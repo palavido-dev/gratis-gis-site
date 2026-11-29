@@ -1,0 +1,780 @@
+{
+  "asOf": "2026-11-29",
+  "asOfLabel": "November 29, 2026",
+  "platforms": [
+    {
+      "id": "agol",
+      "name": "ArcGIS Online",
+      "by": "Esri",
+      "home": "https://www.esri.com/en-us/arcgis/products/arcgis-online/overview"
+    },
+    {
+      "id": "gratis",
+      "name": "GratisGIS",
+      "by": "GratisGIS project",
+      "home": "https://github.com/palavido-dev/gratis-gis"
+    },
+    {
+      "id": "geonode",
+      "name": "GeoNode",
+      "by": "OSGeo community project",
+      "home": "https://geonode.org/"
+    },
+    {
+      "id": "lizmap",
+      "name": "QGIS Server + Lizmap",
+      "by": "QGIS project and 3Liz",
+      "home": "https://www.lizmap.com/"
+    },
+    {
+      "id": "felt",
+      "name": "Felt",
+      "by": "Felt",
+      "home": "https://felt.com/"
+    }
+  ],
+  "bestFit": {
+    "agol": {
+      "text": "Teams that want the broadest, most mature hosted platform, with Esri-run hosting, field and survey apps, analysis tools, training and a large partner network. If your work already runs on ArcGIS, it is the natural home.",
+      "src": [
+        "https://doc.esri.com/en/arcgis-online/latest/reference/faq.html",
+        "https://doc.arcgis.com/en/arcgis-online/get-started/what-is-agol.htm",
+        "https://www.esri.com/en-us/arcgis/products/arcgis-online/resources"
+      ]
+    },
+    "gratis": {
+      "text": "Small GIS teams that want a portal they run themselves, with no per-user fees, standards-based endpoints, an offline browser field app and an ArcGIS Online importer. Still young, and not a drop-in for Esri’s app builders.",
+      "src": [
+        "https://github.com/palavido-dev/gratis-gis/blob/main/README.md"
+      ]
+    },
+    "geonode": {
+      "text": "Organizations that want an open source spatial data infrastructure: a catalog with metadata, OGC services through GeoServer, and shared maps, run on their own servers. It is an OSGeo community project.",
+      "src": [
+        "https://geonode.org/",
+        "https://geonode.org/admin_features/"
+      ]
+    },
+    "lizmap": {
+      "text": "Teams already invested in QGIS who want to publish a QGIS project as a web map with little extra work, self-hosted or through 3Liz’s managed Lizmap Cloud, with commercial support available.",
+      "src": [
+        "https://docs.lizmap.com/current/en/introduction.html",
+        "https://www.lizmap.com/"
+      ]
+    },
+    "felt": {
+      "text": "People who want a polished, hosted, real-time collaborative map in the browser, with a free plan, free viewers, mobile field apps and a developer SDK.",
+      "src": [
+        "https://felt.com/",
+        "https://felt.com/pricing"
+      ]
+    }
+  },
+  "groups": [
+    {
+      "title": "Hosting and licensing",
+      "rows": [
+        {
+          "topic": "Where it runs",
+          "cells": {
+            "agol": {
+              "text": "Hosted by Esri in its cloud. Regional hosting in the United States, Europe and Asia-Pacific.",
+              "lead": "Hosted",
+              "src": [
+                "https://doc.esri.com/en/arcgis-online/latest/reference/faq.html"
+              ]
+            },
+            "gratis": {
+              "text": "On your own Linux server with Docker Compose. The project runs no hosted service today.",
+              "lead": "Self-hosted",
+              "src": [
+                "https://github.com/palavido-dev/gratis-gis/blob/main/README.md"
+              ]
+            },
+            "geonode": {
+              "text": "On your own servers (Docker setup in the README). An official demo exists. No hosted service was found.",
+              "lead": "Self-hosted",
+              "src": [
+                "https://github.com/GeoNode/geonode"
+              ]
+            },
+            "lizmap": {
+              "text": "Self-hosted, or Lizmap Cloud, a managed service run by 3Liz.",
+              "lead": "Both",
+              "src": [
+                "https://www.lizmap.com/"
+              ]
+            },
+            "felt": {
+              "text": "Hosted. Self-hosting is offered on Enterprise plans only.",
+              "lead": "Hosted",
+              "src": [
+                "https://felt.com/security"
+              ]
+            }
+          }
+        },
+        {
+          "topic": "License",
+          "cells": {
+            "agol": {
+              "text": "Commercial subscription.",
+              "src": [
+                "https://doc.esri.com/en/arcgis-online/latest/reference/faq.html"
+              ]
+            },
+            "gratis": {
+              "text": "AGPL-3.0-or-later.",
+              "src": [
+                "https://github.com/palavido-dev/gratis-gis/blob/main/LICENSE"
+              ]
+            },
+            "geonode": {
+              "text": "GPL v3 or later.",
+              "src": [
+                "https://github.com/GeoNode/geonode"
+              ]
+            },
+            "lizmap": {
+              "text": "Open source. QGIS is under the GPL. The Lizmap license version is unverified.",
+              "src": [
+                "https://docs.lizmap.com/current/en/introduction.html",
+                "https://docs.qgis.org/3.44/en/docs/about/license/index.html"
+              ]
+            },
+            "felt": {
+              "text": "Commercial. A free plan exists.",
+              "src": [
+                "https://felt.com/pricing"
+              ]
+            }
+          }
+        },
+        {
+          "topic": "Cost model",
+          "cells": {
+            "agol": {
+              "text": "Subscription. Each plan includes user types and credits. Credits are used by functions such as spatial analysis, routing and geocoding.",
+              "src": [
+                "https://doc.esri.com/en/arcgis-online/latest/reference/faq.html",
+                "https://doc.esri.com/en/arcgis-online/latest/administer/credits.html"
+              ]
+            },
+            "gratis": {
+              "text": "No per-user fees and no credits. You pay for your server. A 4-core, 8 GB server is enough for a small org.",
+              "src": [
+                "https://github.com/palavido-dev/gratis-gis/blob/main/README.md"
+              ]
+            },
+            "geonode": {
+              "text": "Free software. You pay for your own servers and time.",
+              "src": [
+                "https://github.com/GeoNode/geonode"
+              ]
+            },
+            "lizmap": {
+              "text": "Free to self-host. Lizmap Cloud is paid. See the vendor for current plans.",
+              "src": [
+                "https://www.lizmap.com/"
+              ]
+            },
+            "felt": {
+              "text": "Free plan, then paid per-seat plans. Viewers are free on every plan. See the vendor for current plans.",
+              "src": [
+                "https://felt.com/pricing"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Data",
+      "rows": [
+        {
+          "topic": "Formats you can load",
+          "cells": {
+            "agol": {
+              "text": "Shapefile, CSV, file geodatabase, GeoPackage, GeoJSON, KML and KMZ, and Parquet. Uploads up to 500 GB.",
+              "lead": "Yes",
+              "src": [
+                "https://doc.esri.com/en/arcgis-online/latest/reference/supported-items.html"
+              ]
+            },
+            "gratis": {
+              "text": "Shapefile, file geodatabase, GeoPackage, GeoJSON, KML, CSV and GeoParquet.",
+              "lead": "Yes",
+              "src": [
+                "https://github.com/palavido-dev/gratis-gis/blob/main/CHANGELOG.md",
+                "https://github.com/palavido-dev/gratis-gis/blob/main/docs/walkthrough.md"
+              ]
+            },
+            "geonode": {
+              "text": "Shapefile, GeoTIFF, KML and CSV, plus connections to external databases and services.",
+              "lead": "Yes",
+              "src": [
+                "https://geonode.org/user_features/"
+              ]
+            },
+            "lizmap": {
+              "text": "Whatever QGIS reads, for example GeoTIFF, shapefile, GeoJSON, GML and PostgreSQL/PostGIS.",
+              "lead": "Yes",
+              "src": [
+                "https://docs.lizmap.com/current/en/introduction.html"
+              ]
+            },
+            "felt": {
+              "text": "CSV, Excel, GeoJSON, GeoPackage, shapefile, file geodatabase, KML and KMZ, GeoTIFF and more. Up to 100 GB per file.",
+              "lead": "Yes",
+              "src": [
+                "https://felt.com/pricing"
+              ]
+            }
+          }
+        },
+        {
+          "topic": "Formats you can take out",
+          "cells": {
+            "agol": {
+              "text": "Export Data on a hosted layer, for example shapefile or CSV. Parquet is also supported.",
+              "lead": "Yes",
+              "src": [
+                "https://doc.esri.com/en/arcgis-online/latest/reference/faq.html",
+                "https://doc.esri.com/en/arcgis-online/latest/reference/supported-items.html"
+              ]
+            },
+            "gratis": {
+              "text": "GeoJSON, shapefile, file geodatabase, GeoPackage and CSV, for one user or a whole organization. Today this is an API. There is no admin page for it yet.",
+              "lead": "Partial",
+              "src": [
+                "https://github.com/palavido-dev/gratis-gis/blob/main/docs/data-export.md"
+              ]
+            },
+            "geonode": {
+              "text": "Unverified. No page we could read states this.",
+              "lead": "Unverified",
+              "unverified": true
+            },
+            "lizmap": {
+              "text": "Unverified. No page we could read states this.",
+              "lead": "Unverified",
+              "unverified": true
+            },
+            "felt": {
+              "text": "Shapefile, KML, GeoJSON, GeoPackage and GeoTIFF on Team plans and up. CSV and GeoParquet on Business and up.",
+              "lead": "Plan-dependent",
+              "src": [
+                "https://felt.com/pricing"
+              ]
+            }
+          }
+        },
+        {
+          "topic": "Data store",
+          "cells": {
+            "agol": {
+              "text": "Hosted feature layers in Esri’s cloud, stored in a feature data store.",
+              "src": [
+                "https://doc.esri.com/en/arcgis-online/latest/reference/faq.html"
+              ]
+            },
+            "gratis": {
+              "text": "PostgreSQL with PostGIS on your server.",
+              "src": [
+                "https://github.com/palavido-dev/gratis-gis/blob/main/README.md"
+              ]
+            },
+            "geonode": {
+              "text": "PostGIS, with GeoServer serving the data.",
+              "src": [
+                "https://github.com/GeoNode/geonode"
+              ]
+            },
+            "lizmap": {
+              "text": "PostgreSQL/PostGIS, Oracle, SQL Server or files, as defined in the QGIS project.",
+              "src": [
+                "https://docs.lizmap.com/current/en/introduction.html"
+              ]
+            },
+            "felt": {
+              "text": "Stored and managed by Felt. Customer data is in the US by default. Regional hosting is Enterprise only.",
+              "src": [
+                "https://felt.com/security"
+              ]
+            }
+          }
+        },
+        {
+          "topic": "Change history",
+          "cells": {
+            "agol": {
+              "text": "Optional change tracking and editor tracking on hosted layers. The change log uses credits.",
+              "lead": "Partial",
+              "src": [
+                "https://doc.esri.com/en/arcgis-online/latest/manage-data/manage-editing-hfl.html"
+              ]
+            },
+            "gratis": {
+              "text": "Snapshots of a data layer that you can revert to. Not a per-feature version tree.",
+              "lead": "Partial",
+              "src": [
+                "https://github.com/palavido-dev/gratis-gis/blob/main/CHANGELOG.md"
+              ]
+            },
+            "geonode": {
+              "text": "The feature list mentions a versioned geospatial data editor. How it works is unverified.",
+              "lead": "Unverified",
+              "src": [
+                "https://geonode.org/user_features/"
+              ]
+            },
+            "lizmap": {
+              "text": "Unverified. No page we could read states this.",
+              "lead": "Unverified",
+              "unverified": true
+            },
+            "felt": {
+              "text": "Edit tracking (who changed what, and when) on Business plans and up. User-facing version history is unverified.",
+              "lead": "Partial",
+              "src": [
+                "https://felt.com/pricing"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Maps and apps",
+      "rows": [
+        {
+          "topic": "Map viewer and app building",
+          "cells": {
+            "agol": {
+              "text": "Map Viewer and Scene Viewer, with templates and widgets for web apps. Esri’s separate app products were not checked for this page.",
+              "lead": "Yes",
+              "src": [
+                "https://doc.arcgis.com/en/arcgis-online/get-started/what-is-agol.htm"
+              ]
+            },
+            "gratis": {
+              "text": "Map viewer, plus a widget-layout web app builder. Dashboards are web apps built from templates. Not a drop-in for Experience Builder.",
+              "lead": "Yes",
+              "src": [
+                "https://github.com/palavido-dev/gratis-gis/blob/main/docs/walkthrough.md"
+              ]
+            },
+            "geonode": {
+              "text": "A MapStore-based client for maps, dashboards and GeoStories. These come from MapStore.",
+              "lead": "Yes",
+              "src": [
+                "https://geonode.org/dev_features/"
+              ]
+            },
+            "lizmap": {
+              "text": "A web map built from a QGIS project and configured in QGIS with the Lizmap plugin. Works on phones and tablets.",
+              "lead": "Via QGIS",
+              "src": [
+                "https://docs.lizmap.com/current/en/introduction.html"
+              ]
+            },
+            "felt": {
+              "text": "Real-time collaborative maps on every plan. Dashboards on Business plans and up.",
+              "lead": "Yes",
+              "src": [
+                "https://felt.com/pricing"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Field work",
+      "rows": [
+        {
+          "topic": "Mobile and offline",
+          "cells": {
+            "agol": {
+              "text": "Offline map areas with sync. A Mobile Worker user type exists for field collection. The Field Maps and Survey123 product pages were not checked.",
+              "lead": "Yes",
+              "src": [
+                "https://doc.arcgis.com/en/arcgis-online/get-started/what-is-agol.htm",
+                "https://doc.esri.com/en/arcgis-online/latest/administer/user-types-orgs.html"
+              ]
+            },
+            "gratis": {
+              "text": "An offline field app that runs in the browser, with forms and sync. No store-listed native app. An Android app is in development and unreleased.",
+              "lead": "Partial",
+              "src": [
+                "https://github.com/palavido-dev/gratis-gis/blob/main/docs/mobile-field-app.md",
+                "https://github.com/palavido-dev/gratis-gis/blob/main/README.md"
+              ]
+            },
+            "geonode": {
+              "text": "Unverified. Nothing about a mobile app or offline use was found, and the docs site could not be read.",
+              "lead": "Unverified",
+              "unverified": true
+            },
+            "lizmap": {
+              "text": "Online editing of PostgreSQL layers with forms built in QGIS. Offline use is unverified.",
+              "lead": "Partial",
+              "src": [
+                "https://docs.lizmap.com/current/en/publish/lizmap_plugin/editing.html"
+              ]
+            },
+            "felt": {
+              "text": "A Field App for iOS and Android with forms and photos on Team plans and up. Offline maps on Business plans and up.",
+              "lead": "Yes",
+              "src": [
+                "https://felt.com/pricing"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Analysis and processing",
+      "rows": [
+        {
+          "topic": "Analysis tools",
+          "cells": {
+            "agol": {
+              "text": "Feature analysis and raster analysis. Some tools use credits.",
+              "lead": "Yes",
+              "src": [
+                "https://doc.arcgis.com/en/arcgis-online/analyze/perform-analysis-mv.htm",
+                "https://doc.esri.com/en/arcgis-online/latest/administer/credits.html"
+              ]
+            },
+            "gratis": {
+              "text": "Built-in analysis jobs, and Python scripts and notebooks run on the server.",
+              "lead": "Yes",
+              "src": [
+                "https://github.com/palavido-dev/gratis-gis/blob/main/docs/scripts.md",
+                "https://github.com/palavido-dev/gratis-gis/blob/main/CHANGELOG.md"
+              ]
+            },
+            "geonode": {
+              "text": "Chart widgets and querying through the MapStore client. No processing toolbox is named.",
+              "lead": "Partial",
+              "src": [
+                "https://geonode.org/dev_features/"
+              ]
+            },
+            "lizmap": {
+              "text": "QGIS Processing on the desktop. Server-side processing through an add-on Web Processing Service module.",
+              "lead": "Via plugin",
+              "src": [
+                "https://docs.lizmap.com/current/en/introduction.html"
+              ]
+            },
+            "felt": {
+              "text": "Buffer, join, dissolve and clip on Team plans and up. SQL, drive-time areas and raster analysis on Business and up.",
+              "lead": "Plan-dependent",
+              "src": [
+                "https://felt.com/pricing"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Sharing, users and sign-in",
+      "rows": [
+        {
+          "topic": "Users, groups and sharing",
+          "cells": {
+            "agol": {
+              "text": "User types from Viewer to Professional Plus. Groups can be private or public. Content can be shared inside and outside the organization.",
+              "lead": "Yes",
+              "src": [
+                "https://doc.esri.com/en/arcgis-online/latest/administer/user-types-orgs.html",
+                "https://doc.arcgis.com/en/arcgis-online/get-started/what-is-agol.htm"
+              ]
+            },
+            "gratis": {
+              "text": "Organizations, groups and roles. Items are private, organization or public, with per-user and per-group shares that can expire.",
+              "lead": "Yes",
+              "src": [
+                "https://github.com/palavido-dev/gratis-gis/blob/main/docs/walkthrough.md"
+              ]
+            },
+            "geonode": {
+              "text": "Django accounts with per-object read, write and edit permissions. Groups are listed. Detail is unverified.",
+              "lead": "Yes",
+              "src": [
+                "https://geonode.org/admin_features/",
+                "https://geonode.org/"
+              ]
+            },
+            "lizmap": {
+              "text": "Users and groups, with rights per repository, project, layer and editing.",
+              "lead": "Yes",
+              "src": [
+                "https://docs.lizmap.com/current/en/admin/users-groups.html"
+              ]
+            },
+            "felt": {
+              "text": "Map, project and workspace permissions on every plan. Finer role permissions on Business and up.",
+              "lead": "Yes",
+              "src": [
+                "https://felt.com/pricing"
+              ]
+            }
+          }
+        },
+        {
+          "topic": "Single sign-on",
+          "cells": {
+            "agol": {
+              "text": "SAML 2.0 and OpenID Connect (one OIDC provider per organization), plus GitHub, Facebook, Google and Apple sign-in.",
+              "lead": "Yes",
+              "src": [
+                "https://doc.esri.com/en/arcgis-online/latest/administer/saml-logins.html",
+                "https://doc.esri.com/en/arcgis-online/latest/administer/openid-connect-logins.html",
+                "https://doc.esri.com/en/arcgis-online/latest/get-started/sign-in.html"
+              ]
+            },
+            "gratis": {
+              "text": "OpenID Connect and social login through Keycloak. SAML is listed as future work.",
+              "lead": "Partial",
+              "src": [
+                "https://github.com/palavido-dev/gratis-gis/blob/main/docs/auth-model.md"
+              ]
+            },
+            "geonode": {
+              "text": "OAuth and LDAP are named. OpenID Connect and SAML are unverified.",
+              "lead": "Partial",
+              "src": [
+                "https://geonode.org/admin_features/"
+              ]
+            },
+            "lizmap": {
+              "text": "LDAP is documented. OpenID Connect and SAML are unverified.",
+              "lead": "Partial",
+              "src": [
+                "https://docs.lizmap.com/current/en/install/ldap.html"
+              ]
+            },
+            "felt": {
+              "text": "SAML 2.0 on Enterprise plans. Google sign-in on every plan.",
+              "lead": "Plan-dependent",
+              "src": [
+                "https://felt.com/security"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Standards",
+      "rows": [
+        {
+          "topic": "Services it publishes",
+          "cells": {
+            "agol": {
+              "text": "Unverified. The pages we could read do not list the OGC or Esri REST services it publishes.",
+              "lead": "Unverified",
+              "unverified": true
+            },
+            "gratis": {
+              "text": "OGC API Features, Tiles, Styles and Records, plus STAC, CSW and an Esri-style feature service. No WMS or WFS.",
+              "lead": "Yes",
+              "src": [
+                "https://github.com/palavido-dev/gratis-gis/blob/main/CHANGELOG.md",
+                "https://github.com/palavido-dev/gratis-gis/blob/main/docs/ogc-api-strategy.md"
+              ]
+            },
+            "geonode": {
+              "text": "WMS, WFS, WCS, WMTS and CSW, through GeoServer and pycsw.",
+              "lead": "Yes",
+              "src": [
+                "https://geonode.org/",
+                "https://geonode.org/admin_features/"
+              ]
+            },
+            "lizmap": {
+              "text": "QGIS Server serves WMS, WFS (with transactions), WCS, WMTS and OGC API Features.",
+              "lead": "Yes",
+              "src": [
+                "https://docs.qgis.org/3.44/en/docs/server_manual/services.html",
+                "https://docs.qgis.org/3.44/en/docs/server_manual/services/ogcapif.html"
+              ]
+            },
+            "felt": {
+              "text": "Unverified. No page we read says Felt publishes OGC services.",
+              "lead": "Unverified",
+              "unverified": true
+            }
+          }
+        },
+        {
+          "topic": "Services it reads",
+          "cells": {
+            "agol": {
+              "text": "Open standards sources such as KML and OGC services. The exact service types were not checked.",
+              "lead": "Yes",
+              "src": [
+                "https://doc.esri.com/en/arcgis-online/latest/reference/layers.html"
+              ]
+            },
+            "gratis": {
+              "text": "ArcGIS REST services, WMS, WFS, WMTS, and XYZ, PMTiles and MBTiles tiles.",
+              "lead": "Yes",
+              "src": [
+                "https://github.com/palavido-dev/gratis-gis/blob/main/docs/walkthrough.md"
+              ]
+            },
+            "geonode": {
+              "text": "WMS, WFS, WMTS, TMS and CSW sources through the MapStore client.",
+              "lead": "Yes",
+              "src": [
+                "https://geonode.org/dev_features/"
+              ]
+            },
+            "lizmap": {
+              "text": "Unverified. No page we could read states this.",
+              "lead": "Unverified",
+              "unverified": true
+            },
+            "felt": {
+              "text": "WMS, WFS, ArcGIS services and your own tile URLs.",
+              "lead": "Yes",
+              "src": [
+                "https://felt.com/pricing"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Integrations and scripting",
+      "rows": [
+        {
+          "topic": "APIs and scripting",
+          "cells": {
+            "agol": {
+              "text": "ArcGIS API for Python with notebooks, and web APIs and Maps SDKs for developers.",
+              "lead": "Yes",
+              "src": [
+                "https://doc.arcgis.com/en/arcgis-online/get-started/what-is-agol.htm"
+              ]
+            },
+            "gratis": {
+              "text": "REST API with API keys, a Python client, server-side scripts, an MCP server and a QGIS plugin.",
+              "lead": "Yes",
+              "src": [
+                "https://github.com/palavido-dev/gratis-gis/blob/main/docs/scripts.md",
+                "https://github.com/palavido-dev/gratis-gis/blob/main/CHANGELOG.md"
+              ]
+            },
+            "geonode": {
+              "text": "Search and REST APIs, the GeoServer REST API, and a Django codebase you can extend.",
+              "lead": "Yes",
+              "src": [
+                "https://geonode.org/dev_features/"
+              ]
+            },
+            "lizmap": {
+              "text": "QGIS Server plugins can change requests and responses. Lizmap scripting is unverified.",
+              "lead": "Partial",
+              "src": [
+                "https://docs.qgis.org/3.44/en/docs/server_manual/plugins.html"
+              ]
+            },
+            "felt": {
+              "text": "REST API and webhooks on Business plans and up. A JavaScript SDK needs the Platform add-on.",
+              "lead": "Plan-dependent",
+              "src": [
+                "https://developers.felt.com/",
+                "https://felt.com/pricing"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Ecosystem",
+      "rows": [
+        {
+          "topic": "Support and community",
+          "cells": {
+            "agol": {
+              "text": "Esri Community, training classes, Living Atlas content and Esri sales and support.",
+              "lead": "Large",
+              "src": [
+                "https://www.esri.com/en-us/arcgis/products/arcgis-online/resources",
+                "https://doc.esri.com/en/arcgis-online/latest/reference/faq.html"
+              ]
+            },
+            "gratis": {
+              "text": "GitHub Issues and Discussions. A young project with a small community.",
+              "lead": "Small",
+              "src": [
+                "https://github.com/palavido-dev/gratis-gis/blob/main/README.md"
+              ]
+            },
+            "geonode": {
+              "text": "OSGeo mailing lists, Gitter and GitHub issues. Commercial providers are unverified.",
+              "lead": "Community",
+              "src": [
+                "https://geonode.org/communication/",
+                "https://github.com/GeoNode/geonode"
+              ]
+            },
+            "lizmap": {
+              "text": "Commercial support through 3Liz, plus a mailing list, GitHub issues and GIS Stack Exchange.",
+              "lead": "Community and paid",
+              "src": [
+                "https://docs.lizmap.com/current/en/introduction.html"
+              ]
+            },
+            "felt": {
+              "text": "Help center and videos on every plan. Priority email on Business plans and up, premium support on Enterprise.",
+              "lead": "Plan-dependent",
+              "src": [
+                "https://felt.com/pricing"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "behind": [
+    {
+      "text": "It is not a drop-in for Experience Builder, Survey123 or Field Maps. Moving over means rebuilding apps and surveys.",
+      "src": "https://github.com/palavido-dev/gratis-gis/blob/main/README.md"
+    },
+    {
+      "text": "There is no store-listed native mobile app. The field app runs in the browser, and an Android app is still in development.",
+      "src": "https://github.com/palavido-dev/gratis-gis/blob/main/docs/mobile-field-app.md"
+    },
+    {
+      "text": "Enterprise single sign-on stops at OpenID Connect. SAML is future work.",
+      "src": "https://github.com/palavido-dev/gratis-gis/blob/main/docs/auth-model.md"
+    },
+    {
+      "text": "It does not serve WMS or WFS. Clients use OGC API Features and Tiles instead.",
+      "src": "https://github.com/palavido-dev/gratis-gis/blob/main/docs/ogc-api-strategy.md"
+    },
+    {
+      "text": "Whole-organization export exists only as an API today. There is no admin page for it yet.",
+      "src": "https://github.com/palavido-dev/gratis-gis/blob/main/docs/data-export.md"
+    },
+    {
+      "text": "Nobody hosts it for you yet. You run the server, the backups and the upgrades.",
+      "src": "https://github.com/palavido-dev/gratis-gis/blob/main/README.md"
+    },
+    {
+      "text": "The project is young and the community is small, with no training or partner network like Esri’s.",
+      "src": "https://github.com/palavido-dev/gratis-gis/blob/main/README.md"
+    }
+  ]
+}
