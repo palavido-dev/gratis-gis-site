@@ -1,0 +1,168 @@
+---
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Side-by-side capability comparison. All the facts live in
+// src/data/compare.json so an update touches one file. Every cell about
+// another product links to that product's own pages, or is marked
+// Unverified. scripts/check-compare-sources.mjs enforces that.
+import Base from '../layouts/Base.astro';
+import data from '../data/compare.json';
+import { REPO_URL } from '../lib/site';
+
+type Cell = { text: string; lead?: string; src?: string[]; unverified?: boolean };
+const platforms = data.platforms;
+const bestFit = data.bestFit as Record<string, Cell>;
+const hostOf = (u: string) => new URL(u).hostname.replace(/^www\./, '');
+const SITE_REPO = `${REPO_URL}-site`;
+const CORRECTIONS = `${SITE_REPO}/issues/new?title=Comparison%20page%20correction`;
+---
+
+<Base
+  title="Compare GratisGIS with other web GIS platforms"
+  description="An honest side-by-side of ArcGIS Online, GratisGIS, GeoNode, QGIS Server with Lizmap, and Felt. Each claim about another product links to its own pages."
+  path="/compare/"
+  breadcrumbs={[{ name: 'Compare', path: '/compare/' }]}
+>
+  <article class="wrap prose compare-page">
+    <p class="eyebrow">Compare</p>
+    <h1>GratisGIS next to other web GIS platforms</h1>
+    <p class="asof">
+      Facts as of <time datetime={data.asOf}>{data.asOfLabel}</time>.
+    </p>
+    <p>
+      This page exists so you can pick the right tool, not so we can win. Each platform here is
+      good at something, and we start with what that is. Every statement about another product
+      links to that product’s own pages. Where we could not check something, the cell says{' '}
+      <strong>Unverified</strong> instead of guessing. Claims about GratisGIS link to the project
+      files they come from.
+    </p>
+    <p>
+      If something is wrong or out of date, please{' '}
+      <a href={CORRECTIONS}>send a correction</a>. We fix them quickly. The longer story for people
+      moving off Esri is on the{' '}
+      <a href="/arcgis-online-alternative/">ArcGIS Online alternative</a> page.
+    </p>
+
+    <h2>Best fit</h2>
+    <div class="fit-grid">
+      {
+        platforms.map((p) => (
+          <section class="fit" aria-labelledby={`fit-${p.id}`}>
+            <h3 id={`fit-${p.id}`}>
+              <a href={p.home}>{p.name}</a>
+            </h3>
+            <p class="by">{p.by}</p>
+            <p>{bestFit[p.id].text}</p>
+            <p class="src">
+              Sources:{' '}
+              {bestFit[p.id].src!.map((s, i) => (
+                <>
+                  {i > 0 && ', '}
+                  <a href={s}>{hostOf(s)}</a>
+                </>
+              ))}
+            </p>
+          </section>
+        ))
+      }
+    </div>
+
+    <h2>Capability matrix</h2>
+    <p>
+      Cells start with a plain word, then a short note. “Plan-dependent” means the answer changes
+      with the plan you buy. Links under a cell are the pages we read.
+    </p>
+    {
+      data.groups.map((group) => (
+        <>
+          <h3 class="group-title">{group.title}</h3>
+          <div class="table-scroll" tabindex="0" role="region" aria-label={group.title}>
+            <table class="matrix">
+              <thead>
+                <tr>
+                  <th scope="col"><span class="visually-hidden">Topic</span></th>
+                  {platforms.map((p) => (
+                    <th scope="col">{p.name}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {group.rows.map((row) => (
+                  <tr>
+                    <th scope="row">{row.topic}</th>
+                    {platforms.map((p) => {
+                      const cell = (row.cells as Record<string, Cell>)[p.id];
+                      return (
+                        <td class={cell.unverified ? 'unverified' : undefined}>
+                          {cell.lead && <strong class="lead">{cell.lead}. </strong>}
+                          {cell.unverified && cell.text.startsWith('Unverified') ? cell.text.replace(/^Unverified\.?\s*/, '') : cell.text}
+                          {cell.src && (
+                            <span class="src">
+                              {cell.src.map((s, i) => (
+                                <>
+                                  {i > 0 && ' '}
+                                  <a href={s}>Source{cell.src!.length > 1 ? ` ${i + 1}` : ''}</a>
+                                </>
+                              ))}
+                            </span>
+                          )}
+                        </td>
+                      );
+                    })}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </>
+      ))
+    }
+
+    <h2>Where GratisGIS is behind</h2>
+    <p>Stated plainly, so you do not have to find it out after installing:</p>
+    <ul>
+      {
+        data.behind.map((b) => (
+          <li>
+            {b.text} <a href={b.src}>Source</a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <h2>How we keep this honest</h2>
+    <ul>
+      <li>We re-check each cell before every update, and move it to Unverified when we cannot.</li>
+      <li>Only the vendor’s own pages count as a source for that vendor’s product.</li>
+      <li>Prices are left out on purpose. They change, so follow the vendor’s own pricing page.</li>
+      <li>
+        The data lives in one file,{' '}
+        <a href={`${SITE_REPO}/blob/main/src/data/compare.json`}>compare.json</a>, and a script checks that every cell about another product has a source or says Unverified.
+      </li>
+    </ul>
+    <p>
+      Spot an error, or run one of these projects and want your entry reworded?{' '}
+      <a href={CORRECTIONS}>Tell us</a>.
+    </p>
+
+    <p class="fineprint">
+      GratisGIS is an independent open source project. It is not affiliated with or endorsed by
+      Esri, the GeoNode project, 3Liz, the QGIS project or Felt. Product names belong to their
+      owners and appear only to describe what each one does.
+    </p>
+  </article>
+</Base>
+
+<style>
+  .compare-page { max-width: 80rem; }
+  .asof { color: var(--muted, #555); margin-top: -0.5rem; }
+  .fit-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+  .fit { border: 1px solid var(--line, #d8d8d8); border-radius: 8px; padding: 0.9rem 1rem; }
+  .fit h3 { margin: 0 0 0.1rem; }
+  .fit .by { margin: 0 0 0.5rem; font-size: 0.85rem; opacity: 0.75; }
+  .src { display: block; margin-top: 0.4rem; font-size: 0.8rem; opacity: 0.85; }
+  .group-title { margin-top: 2rem; }
+  table.matrix { min-width: 60rem; }
+  table.matrix td { vertical-align: top; font-size: 0.9rem; min-width: 11rem; }
+  table.matrix .lead { display: block; font-size: 0.95rem; }
+  td.unverified { font-style: italic; }
+</style>

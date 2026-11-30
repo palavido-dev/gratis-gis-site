@@ -12,7 +12,8 @@
     "preview": "astro preview",
     "check": "astro check",
     "sync:releases": "node scripts/sync-releases.mjs",
-    "sync:help": "node scripts/sync-help.mjs"
+    "sync:help": "node scripts/sync-help.mjs",
+    "check:compare": "node scripts/check-compare-sources.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "3.7.4",

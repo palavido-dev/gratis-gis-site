@@ -73,6 +73,9 @@ jobs:
       - name: Type check
         run: pnpm check
 
+      - name: Check comparison sources
+        run: pnpm check:compare
+
       - name: Build
         run: pnpm build
         env:
