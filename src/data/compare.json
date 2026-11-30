@@ -35,21 +35,22 @@
   ],
   "bestFit": {
     "agol": {
-      "text": "Teams that want the broadest, most mature hosted platform, with Esri-run hosting, field and survey apps, analysis tools, training and a large partner network. If your work already runs on ArcGIS, it is the natural home.",
+      "text": "Teams that want the broadest, most mature hosted platform: Esri-run hosting, a full set of apps (Field Maps, Survey123, Dashboards, Experience Builder, StoryMaps), analysis tools, training and a large partner network. If your work already runs on ArcGIS, it is the natural home.",
       "src": [
         "https://doc.esri.com/en/arcgis-online/latest/reference/faq.html",
         "https://doc.arcgis.com/en/arcgis-online/get-started/what-is-agol.htm",
-        "https://www.esri.com/en-us/arcgis/products/arcgis-online/resources"
+        "https://www.esri.com/en-us/arcgis/products/arcgis-online/resources",
+        "https://www.esri.com/en-us/arcgis/products/index"
       ]
     },
     "gratis": {
-      "text": "Small GIS teams that want a portal they run themselves, with no per-user fees, standards-based endpoints, an offline browser field app and an ArcGIS Online importer. Still young, and not a drop-in for Esri’s app builders.",
+      "text": "Small GIS teams that want a portal they run themselves, with no per-user fees, standards-based endpoints, an offline browser field app, full edit history and an ArcGIS Online importer. Still young, and not a drop-in for Esri’s app builders.",
       "src": [
         "https://github.com/palavido-dev/gratis-gis/blob/main/README.md"
       ]
     },
     "geonode": {
-      "text": "Organizations that want an open source spatial data infrastructure: a catalog with metadata, OGC services through GeoServer, and shared maps, run on their own servers. It is an OSGeo community project.",
+      "text": "Organizations that want an open source spatial data infrastructure: a catalog with metadata, OGC services through GeoServer, and shared maps, run on their own servers or through a hosting provider. It is an OSGeo community project.",
       "src": [
         "https://geonode.org/",
         "https://geonode.org/admin_features/"
@@ -92,10 +93,11 @@
               ]
             },
             "geonode": {
-              "text": "On your own servers (Docker setup in the README). An official demo exists. No hosted service was found.",
-              "lead": "Self-hosted",
+              "lead": "Both",
+              "text": "Self-hosted (Docker setup in the README). Hosted GeoNode is also offered by Kartoza through its GeoSpatialHosting service. That is a third party, not the GeoNode project.",
               "src": [
-                "https://github.com/GeoNode/geonode"
+                "https://github.com/GeoNode/geonode",
+                "https://kartoza.github.io/GeoHosting-Documentation/products/geonode/overview"
               ]
             },
             "lizmap": {
@@ -106,7 +108,7 @@
               ]
             },
             "felt": {
-              "text": "Hosted. Self-hosting is offered on Enterprise plans only.",
+              "text": "Hosted. Self-hosting is offered on Enterprise plans only, as a single-tenant deployment in your own AWS account.",
               "lead": "Hosted",
               "src": [
                 "https://felt.com/security"
@@ -224,8 +226,8 @@
               ]
             },
             "felt": {
-              "text": "CSV, Excel, GeoJSON, GeoPackage, shapefile, file geodatabase, KML and KMZ, GeoTIFF and more. Up to 100 GB per file.",
               "lead": "Yes",
+              "text": "CSV, Excel, GeoJSON, GeoPackage, shapefile, file geodatabase, KML and KMZ, GeoTIFF and more. No per-file size limit is stated on the pricing page. Uploads count toward a monthly processing allowance that depends on the plan.",
               "src": [
                 "https://felt.com/pricing"
               ]
@@ -244,10 +246,11 @@
               ]
             },
             "gratis": {
-              "text": "GeoJSON, shapefile, file geodatabase, GeoPackage and CSV, for one user or a whole organization. Today this is an API. There is no admin page for it yet.",
-              "lead": "Partial",
+              "lead": "Yes",
+              "text": "Each layer downloads as GeoJSON, CSV or GeoParquet. An admin can export a whole organization from the Admin Export page as GeoJSON, shapefile, file geodatabase, GeoPackage or CSV, or as one full archive. Everyone can download their own items.",
               "src": [
-                "https://github.com/palavido-dev/gratis-gis/blob/main/docs/data-export.md"
+                "https://github.com/palavido-dev/gratis-gis/blob/main/docs/data-export.md",
+                "https://github.com/palavido-dev/gratis-gis/blob/main/CHANGELOG.md"
               ]
             },
             "geonode": {
@@ -256,9 +259,11 @@
               "unverified": true
             },
             "lizmap": {
-              "text": "Unverified. No page we could read states this.",
-              "lead": "Unverified",
-              "unverified": true
+              "lead": "Yes",
+              "text": "Export from the attribute table as GeoJSON and GML by default. GeoPackage, ODS, CSV and XLSX with the WfsOutputExtension plugin on QGIS Server.",
+              "src": [
+                "https://docs.lizmap.com/3.6/en/publish/lizmap_plugin/attribute_table.html"
+              ]
             },
             "felt": {
               "text": "Shapefile, KML, GeoJSON, GeoPackage and GeoTIFF on Team plans and up. CSV and GeoParquet on Business and up.",
@@ -315,10 +320,11 @@
               ]
             },
             "gratis": {
-              "text": "Snapshots of a data layer that you can revert to. Not a per-feature version tree.",
-              "lead": "Partial",
+              "lead": "Yes",
+              "text": "Earlier versions of edited features are kept, and a time slider shows a layer as of a past moment. Snapshots of a layer can be reverted to. On a multi-organization install an operator can limit how long history is kept.",
               "src": [
-                "https://github.com/palavido-dev/gratis-gis/blob/main/CHANGELOG.md"
+                "https://github.com/palavido-dev/gratis-gis/blob/main/CHANGELOG.md",
+                "https://github.com/palavido-dev/gratis-gis/blob/main/apps/portal-api/src/data-layer/features.controller.ts"
               ]
             },
             "geonode": {
@@ -351,10 +357,14 @@
           "topic": "Map viewer and app building",
           "cells": {
             "agol": {
-              "text": "Map Viewer and Scene Viewer, with templates and widgets for web apps. Esri’s separate app products were not checked for this page.",
               "lead": "Yes",
+              "text": "Map Viewer and Scene Viewer, plus Esri’s apps: Dashboards, Experience Builder (a no-code and low-code web app builder), StoryMaps, Field Maps and Survey123.",
               "src": [
-                "https://doc.arcgis.com/en/arcgis-online/get-started/what-is-agol.htm"
+                "https://doc.arcgis.com/en/arcgis-online/get-started/what-is-agol.htm",
+                "https://www.esri.com/en-us/arcgis/products/index",
+                "https://www.esri.com/en-us/arcgis/products/arcgis-experience-builder/overview",
+                "https://www.esri.com/en-us/arcgis/products/arcgis-dashboards/overview",
+                "https://www.esri.com/en-us/arcgis/products/arcgis-storymaps/overview"
               ]
             },
             "gratis": {
@@ -396,11 +406,12 @@
           "topic": "Mobile and offline",
           "cells": {
             "agol": {
-              "text": "Offline map areas with sync. A Mobile Worker user type exists for field collection. The Field Maps and Survey123 product pages were not checked.",
               "lead": "Yes",
+              "text": "Field Maps is a mobile field data collection app with full offline capture. Survey123 is a form-based app that works offline and syncs when back online. Offline map areas are also supported.",
               "src": [
-                "https://doc.arcgis.com/en/arcgis-online/get-started/what-is-agol.htm",
-                "https://doc.esri.com/en/arcgis-online/latest/administer/user-types-orgs.html"
+                "https://www.esri.com/en-us/arcgis/products/arcgis-field-maps/overview",
+                "https://www.esri.com/en-us/arcgis/products/arcgis-survey123/overview",
+                "https://doc.arcgis.com/en/arcgis-online/get-started/what-is-agol.htm"
               ]
             },
             "gratis": {
@@ -553,10 +564,11 @@
               ]
             },
             "lizmap": {
-              "text": "LDAP is documented. OpenID Connect and SAML are unverified.",
               "lead": "Partial",
+              "text": "LDAP is documented. SAML is available through a Jelix module that installs into Lizmap. OpenID Connect is unverified.",
               "src": [
-                "https://docs.lizmap.com/current/en/install/ldap.html"
+                "https://docs.lizmap.com/current/en/install/ldap.html",
+                "https://github.com/jelix/saml-module"
               ]
             },
             "felt": {
@@ -577,16 +589,19 @@
           "topic": "Services it publishes",
           "cells": {
             "agol": {
-              "text": "Unverified. The pages we could read do not list the OGC or Esri REST services it publishes.",
-              "lead": "Unverified",
-              "unverified": true
+              "lead": "Yes",
+              "text": "OGC API Features and WFS from hosted feature layers, and WMTS from hosted tile layers. These are read-only, and hosted WFS returns at most 3,000 features per request. No WMS publishing is stated.",
+              "src": [
+                "https://doc.esri.com/en/arcgis-online/latest/reference/ogc.html",
+                "https://doc.esri.com/en/arcgis-online/latest/manage-data/publish-wfs.html"
+              ]
             },
             "gratis": {
               "text": "OGC API Features, Tiles, Styles and Records, plus STAC, CSW and an Esri-style feature service. No WMS or WFS.",
               "lead": "Yes",
               "src": [
                 "https://github.com/palavido-dev/gratis-gis/blob/main/CHANGELOG.md",
-                "https://github.com/palavido-dev/gratis-gis/blob/main/docs/ogc-api-strategy.md"
+                "https://github.com/palavido-dev/gratis-gis/blob/main/docs/vector-tiles.md"
               ]
             },
             "geonode": {
@@ -616,10 +631,10 @@
           "topic": "Services it reads",
           "cells": {
             "agol": {
-              "text": "Open standards sources such as KML and OGC services. The exact service types were not checked.",
               "lead": "Yes",
+              "text": "WMS, WMTS, WFS, WCS and OGC API Features layers can be added. Token-secured OGC layers are not supported.",
               "src": [
-                "https://doc.esri.com/en/arcgis-online/latest/reference/layers.html"
+                "https://doc.esri.com/en/arcgis-online/latest/reference/ogc.html"
               ]
             },
             "gratis": {
@@ -762,11 +777,7 @@
     },
     {
       "text": "It does not serve WMS or WFS. Clients use OGC API Features and Tiles instead.",
-      "src": "https://github.com/palavido-dev/gratis-gis/blob/main/docs/ogc-api-strategy.md"
-    },
-    {
-      "text": "Whole-organization export exists only as an API today. There is no admin page for it yet.",
-      "src": "https://github.com/palavido-dev/gratis-gis/blob/main/docs/data-export.md"
+      "src": "https://github.com/palavido-dev/gratis-gis/blob/main/CHANGELOG.md"
     },
     {
       "text": "Nobody hosts it for you yet. You run the server, the backups and the upgrades.",
