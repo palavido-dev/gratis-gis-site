@@ -590,7 +590,7 @@
           "cells": {
             "agol": {
               "lead": "Yes",
-              "text": "OGC API Features and WFS from hosted feature layers, and WMTS from hosted tile layers. These are read-only, and hosted WFS returns at most 3,000 features per request. No WMS publishing is stated.",
+              "text": "Hosted feature layers and hosted tile layers, plus OGC API Features and WFS from hosted feature layers and WMTS from hosted tile layers. The OGC layers are read-only, and hosted WFS returns at most 3,000 features per request. No WMS publishing is stated.",
               "src": [
                 "https://doc.esri.com/en/arcgis-online/latest/reference/ogc.html",
                 "https://doc.esri.com/en/arcgis-online/latest/manage-data/publish-wfs.html"
@@ -632,7 +632,7 @@
           "cells": {
             "agol": {
               "lead": "Yes",
-              "text": "WMS, WMTS, WFS, WCS and OGC API Features layers can be added. Token-secured OGC layers are not supported.",
+              "text": "WMS, WMTS and WFS layers can be added to a map. Token-secured OGC layers are not supported.",
               "src": [
                 "https://doc.esri.com/en/arcgis-online/latest/reference/ogc.html"
               ]
