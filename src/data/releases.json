@@ -1,30 +1,30 @@
 {
-  "currentVersion": "1.5.0",
-  "currentDate": "Nov 13, 2026",
-  "currentIsoDate": "2026-11-13",
+  "currentVersion": "2.0.0",
+  "currentDate": "Dec 1, 2026",
+  "currentIsoDate": "2026-12-01",
   "recent": [
     {
-      "version": "1.5.0",
+      "version": "2.0.0",
+      "date": "Dec 1, 2026",
+      "isoDate": "2026-12-01",
+      "summary": "GratisGIS 2.0 is the biggest release since 1.0."
+    },
+    {
+      "version": "1.7.0",
+      "date": "Nov 23, 2026",
+      "isoDate": "2026-11-23",
+      "summary": "Minor release: a full expression language with data access, Field Maps and users-and-groups import from ArcGIS Online, external GNSS receivers in the field…"
+    },
+    {
+      "version": "1.6.1",
       "date": "Nov 13, 2026",
       "isoDate": "2026-11-13",
-      "summary": "Reliability release. It finishes the full code review that 1.4.3 started: every remaining significant and minor finding is fixed or tracked."
-    },
-    {
-      "version": "1.4.3",
-      "date": "Nov 12, 2026",
-      "isoDate": "2026-11-12",
-      "summary": "Security and data-safety release, from a full review of the code."
-    },
-    {
-      "version": "1.4.2",
-      "date": "Nov 11, 2026",
-      "isoDate": "2026-11-11",
-      "summary": "Patch release. Nothing here is breaking."
+      "summary": "Patch release: the sign-in page logo, a deploy step that keeps Keycloak's login theme current, release tagging, and a dependency security update."
     }
   ],
-  "releaseCount": 117,
+  "releaseCount": 121,
   "firstReleaseMonth": "July 2026",
   "v1Date": "October 31, 2026",
   "v1IsoDate": "2026-10-31",
-  "generatedAt": "2026-11-13T06:24:51.590Z"
+  "generatedAt": "2026-12-01T22:39:30.482Z"
 }
