@@ -69,6 +69,81 @@ Collectors must be able to sign in (or already have a session) on
 that phone. Sharing the data collection item controls who can open
 the deployment; editing still follows each data layer's permissions.
 
+## Adding features
+
+Tap **+** (pick a feature type first when the deployment has more
+than one). The form opens straight away, over half of the map, for a
+point, a line or a polygon. While it is open a pin sits in the middle
+of the map and **Locate** is the only button left on the map; pinch
+to zoom.
+
+- **A point** is **Not set** until **Add point** puts it where the pin
+  is. Its form's **Location** then shows the coordinates, and the
+  button, now **Update point**, moves the point to the pin again. The placed point is marked on the map, and only the button
+  moves it.
+- **A line or polygon** starts with no vertex. The form's **Shape**
+  bar shows how many vertices there are, with the line's length or the
+  polygon's area beside them: **Add vertex** puts the next one at the
+  pin, **Update vertex** moves the last one to the pin, and **Undo**
+  (the arrow) removes the last.
+  The shape is drawn on the map as it grows. A line needs 2 vertices
+  and a polygon 3 (it closes itself) before it can be saved.
+- **The pin goes where the map goes.** Tap **Locate** and the map,
+  with the pin, follows your GPS position; the point and vertex
+  buttons then use the fix itself. Move the map by hand, or tap a spot
+  to bring it under the pin, and the pin stays where you put it until
+  you tap **Locate** again.
+- **Snapping.** The pin snaps to the nearest vertex, or failing that
+  the nearest edge, of a feature already on the map; its ring turns
+  magenta when it would. Turn it off with **Snap to features** in the
+  **⋮** menu; the choice is kept on the device. A GPS position is
+  never snapped.
+
+**Copy** in a feature's details opens a new form the same way, with
+the feature's attributes filled in.
+
+## GNSS receivers and location details
+
+The field app uses the phone's own location by default. For better
+accuracy, connect an external GNSS receiver:
+
+1. Pair the receiver with the phone or computer in its Bluetooth
+   settings, or plug in a USB receiver on a computer.
+2. In the field app, open the **More** menu and tap **Connect a GNSS
+   receiver**, then pick the receiver.
+3. The strip under the header shows the fix type, satellites and
+   accuracy, for example "RTK fixed · 18 sats · ±0.02 m". When the
+   receiver does not send its own error estimate (an NMEA GST
+   sentence), the accuracy is a rough figure from HDOP and reads
+   "about".
+
+Connecting a receiver needs Chrome on Android, or Chrome or Edge on a
+computer. Other browsers, including every browser on iPhone and
+iPad, cannot reach a receiver directly. There, use the receiver
+maker's app to feed the device's own location (a mock location app
+on Android, or the receiver's app on iOS), and the field app picks it
+up like any other location.
+
+**Location details on new points.** When a point is collected at the
+current location, the app fills these columns if the layer has them,
+and leaves them alone otherwise:
+
+| Detail | Column names |
+|---|---|
+| Latitude, longitude, altitude | `lat`, `lon`, `altitude`, `esrignss_latitude`, `esrignss_longitude`, `esrignss_altitude` and similar |
+| Horizontal and vertical accuracy | `h_accuracy`, `v_accuracy`, `esrignss_h_rms`, `esrignss_v_rms` |
+| Fix type | `fix_type`, `esrignss_fixtype` (a code in a number column, text in a text column) |
+| Satellites | `num_sats`, `esrignss_numsats` |
+| PDOP, HDOP, VDOP | `pdop`, `hdop`, `vdop`, `esrignss_pdop`, `esrignss_hdop`, `esrignss_vdop` |
+| Correction age and base station | `corr_age`, `station_id`, `esrignss_correctionage`, `esrignss_stationid` |
+| Receiver and source | `gnss_receiver`, `position_source_type`, `esrignss_receiver`, `esrignss_positionsourcetype` |
+| Fix time | `fix_at`, `esrignss_fixdatetime` |
+
+The `esrignss_` names are the ones ArcGIS Field Maps uses, so a layer
+moved from ArcGIS Online keeps filling the same columns. Receiver
+details stay empty when the point came from the phone's own location.
+A value the form already has is never overwritten.
+
 ## Offline: Download and Refresh
 
 In the field runtime **More** menu (and on the Layers sheet):
