@@ -41,6 +41,7 @@ export interface HelpNavNode {
 const CATEGORY_ORDER: Record<string, number> = {
   'getting-started': 10,
   items: 20,
+  android: 25,
   'map-editing': 30,
   forms: 40,
   'web-apps': 50,
@@ -69,6 +70,7 @@ const SUBCATEGORY_ORDER: Record<string, number> = {
 
 const CATEGORY_LABELS: Record<string, string> = {
   'getting-started': 'Getting started',
+  android: 'Android field app (beta)',
   'coming-from-arcgis': 'Coming from ArcGIS',
   'map-editing': 'Map editing',
   'web-apps': 'Web apps',
