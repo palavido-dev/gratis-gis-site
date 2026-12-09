@@ -8,7 +8,12 @@ import Base from '../layouts/Base.astro';
 import fieldDownload from '../assets/shots/field-offline-download.webp';
 import fieldCollect from '../assets/shots/field-offline-collect.webp';
 import fieldSync from '../assets/shots/field-offline-sync.webp';
-import { DEMO_URL } from '../lib/site';
+import { DEMO_URL, REPO_URL } from '../lib/site';
+
+const RELEASES_URL = `${REPO_URL}/releases`;
+// Public TestFlight link: none exists yet. Until one does, iOS testers ask
+// for an invite through an issue. Swap this for the TestFlight link later.
+const IOS_INVITE_URL = `${REPO_URL}/issues/new?title=${encodeURIComponent('TestFlight invite request')}&body=${encodeURIComponent('I would like to test the iPhone app. (Please do not put your Apple ID email here. I will ask you for it privately.)')}`;
 
 const steps = [
   {
@@ -43,9 +48,10 @@ const steps = [
     <h1>Offline field data collection without per-user licenses</h1>
     <p>
       GratisGIS includes a field app for collecting GIS data on a phone or tablet, with or without
-      signal. It runs in the phone’s browser and can be added to the home screen, so there is
-      nothing to install from an app store. Every collector signs in with their own account, and
-      adding collectors costs nothing.
+      signal. The field app that runs in the phone’s browser works today and can be added to the
+      home screen, so there is nothing to install from an app store. Native Android and iPhone
+      apps are in beta. Every collector signs in with their own account, and adding collectors
+      costs nothing.
     </p>
 
     <ol class="steps steps-shots">
@@ -116,11 +122,36 @@ const steps = [
       readable in <a href="/qgis/">QGIS</a> and through standard OGC APIs the moment they sync.
     </p>
 
+    <h2>Native Android and iPhone apps (beta)</h2>
+    <p>
+      I am building native apps for Android and iPhone alongside the browser version. They are
+      in beta now and I am looking for people to try them. They are not in Google Play or the
+      App Store yet. I am working toward both, but for now you install them directly.
+    </p>
+    <ul>
+      <li>
+        <strong>Android:</strong> download the signed APK from
+        <a href={RELEASES_URL}>GitHub Releases</a>. Pick the release named “GratisGIS Field” with
+        the highest version number, then the file ending in <code>-universal.apk</code>, or
+        <code>-arm64-v8a.apk</code> for most recent phones. The{' '}
+        <a href="/help/items/field-app-android/">install steps</a> walk through it.
+      </li>
+      <li>
+        <strong>iPhone:</strong> the beta is on Apple’s TestFlight, which is invite only for
+        now. <a href={IOS_INVITE_URL}>Ask for an invite</a> and I will send one.
+      </li>
+    </ul>
+    <p>
+      Both are beta software, so expect rough edges. If something is confusing or broken, please
+      tell me on <a href={`${REPO_URL}/issues`}>GitHub</a>. The
+      <a href={`${REPO_URL}/issues/1346`}>phone testing issue</a> is a good place to start.
+    </p>
+
     <h2>What it is not</h2>
     <p>
-      The field app is a web app, not a native iOS or Android app, and it is not a drop-in
-      replacement for ArcGIS Field Maps or Survey123. If you depend on external GNSS receiver
-      integration or Survey123’s advanced form logic, test your workflow on the demo first.{' '}
+      The browser field app is a web app, and the native apps are still in beta. Neither is a
+      drop-in replacement for ArcGIS Field Maps or Survey123 yet. If you depend on Survey123’s
+      advanced form logic, test your workflow on the demo first.{' '}
       <a href="/help/coming-from-arcgis/field-maps-to-data-collection/">Field Maps to data collection</a>{' '}
       maps a Field Maps setup onto GratisGIS step by step. The{' '}
       <a href="/arcgis-online-alternative/">comparison with ArcGIS Online</a> covers the rest.
