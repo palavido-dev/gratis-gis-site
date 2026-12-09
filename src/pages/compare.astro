@@ -55,10 +55,7 @@ const CORRECTIONS = `${SITE_REPO}/issues/new?title=Comparison%20page%20correctio
             <p class="src">
               Sources:{' '}
               {bestFit[p.id].src!.map((s, i) => (
-                <>
-                  {i > 0 && ', '}
-                  <a href={s}>{hostOf(s)}</a>
-                </>
+                <>{i > 0 && ', '}<a href={s}>{hostOf(s)}</a></>
               ))}
             </p>
           </section>
