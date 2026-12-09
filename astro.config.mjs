@@ -18,6 +18,7 @@ const lastCommit = lastCommitDate();
 export default defineConfig({
   site: 'https://gratisgis.org',
   output: 'static',
+  compressHTML: false,
   trailingSlash: 'ignore',
   build: {
     // /install/index.html, so /install and /install/ both resolve on Pages.
