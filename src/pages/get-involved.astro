@@ -1,0 +1,122 @@
+---
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// An open invitation to help: testers, translators, writers, coders,
+// students. Detail lives in CONTRIBUTING.md in the main repository, so
+// this page stays short and links there instead of repeating it.
+import Base from '../layouts/Base.astro';
+import { DEMO_URL, REPO_URL, repoFile } from '../lib/site';
+
+// No public TestFlight link exists yet, so iPhone testers email for an invite.
+const IOS_INVITE_EMAIL = 'matthew.palavido@gmail.com';
+const IOS_INVITE_URL = `mailto:${IOS_INVITE_EMAIL}?subject=${encodeURIComponent('TestFlight invite')}&body=${encodeURIComponent('Please send me a TestFlight invite for the GratisGIS iPhone app. My Apple ID email is: ')}`;
+const RELEASES_URL = `${REPO_URL}/releases`;
+const ISSUES_URL = `${REPO_URL}/issues`;
+const GOOD_FIRST_URL = `${ISSUES_URL}?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22`;
+const DISCUSSIONS_URL = `${REPO_URL}/discussions`;
+---
+
+<Base
+  title="Get involved: help build GratisGIS | GratisGIS"
+  description="GratisGIS is a one person project that would like to be a community. Try it, report bugs, test the phone apps, translate, write docs, or send a fix. All of it helps."
+  path="/get-involved/"
+  breadcrumbs={[{ name: 'Get involved', path: '/get-involved/' }]}
+>
+  <article class="wrap prose">
+    <p class="eyebrow">Get involved</p>
+    <h1>Come help build this</h1>
+    <p>
+      I started GratisGIS because I spent about thirty years working with GIS software and wanted
+      something that small teams, schools and local governments could run without a license bill.
+      Right now it is mostly me, and I would much rather it were a group of people. You do not
+      need to be a developer, and you do not need to commit to anything. If you have ten minutes
+      and a curious streak, there is probably something here for you.
+    </p>
+
+    <h2>Try it and tell me what breaks</h2>
+    <p>
+      The quickest way to help is to use it. Open the <a href={DEMO_URL}>live demo</a>, click
+      around, and try to do something you would really do at work. When something is confusing,
+      slow or broken, that is useful to me, even if it feels minor. You can
+      <a href={ISSUES_URL}>open an issue on GitHub</a>, and it is fine if you are not sure how to
+      word it. A sentence about what you expected and what happened is plenty.
+    </p>
+
+    <h2>Test the phone apps</h2>
+    <p>
+      The Android and iPhone field apps are in beta, and I need people who will actually take
+      them outside. Real phones, real signal problems and real data entry teach me things I
+      cannot learn at my desk.
+    </p>
+    <ul>
+      <li>
+        <strong>Android:</strong> download the signed APK from
+        <a href={RELEASES_URL}>GitHub Releases</a>. The
+        <a href="/help/items/field-app-android/">install steps</a> walk through it.
+      </li>
+      <li>
+        <strong>iPhone:</strong> the beta is on TestFlight, which is invite only for now. Email
+        me at <a href={IOS_INVITE_URL}>{IOS_INVITE_EMAIL}</a> with the email address of your
+        Apple ID and I will send you an invite.
+      </li>
+    </ul>
+    <p>
+      The <a href={`${ISSUES_URL}/1346`}>phone testing issue</a> is the place to say what felt
+      rough. Both apps are beta software, so expect some rough edges.
+    </p>
+
+    <h2>Translate it</h2>
+    <p>
+      GratisGIS is only as useful as the language it speaks. Brazilian Portuguese is the first
+      translation, and a native speaker is checking it over now. If you speak another language
+      and would like to see it here, or you want to review an existing one, I would love the
+      help. The
+      <a href={`${REPO_URL}/issues/509`}>Portuguese review issue</a> shows how that work goes.
+    </p>
+
+    <h2>Write or fix the docs</h2>
+    <p>
+      Good documentation is written by people who just got confused by something. If you know
+      ArcGIS, reading the “Coming from ArcGIS” help pages and telling me what is wrong or
+      missing is a real contribution. So is a screenshot, a typo fix, or a page for a task you
+      wished had one.
+    </p>
+
+    <h2>Send some code</h2>
+    <p>
+      If you write code, there are issues marked
+      <a href={GOOD_FIRST_URL}>good first issue</a> that are sized for a first contribution. The
+      <a href={repoFile('CONTRIBUTING.md')}>contributing guide</a> covers how to set things up,
+      how the project is organized and how to open a pull request. I read everything that comes
+      in, and I would rather help you get a rough first attempt right than have you stay away
+      because it is not perfect yet.
+    </p>
+
+    <h2>Students and anyone new to open source</h2>
+    <p>
+      If you are a student, or this would be your first time helping an open source project, I
+      wrote a short <a href={repoFile('docs/STUDENTS.md')}>start here guide</a> just for you. It
+      is a good fit for a class project, a capstone, or a bit of experience to point to later.
+      If you teach GIS and think your students might want to try it, please write to me.
+    </p>
+
+    <h2>Spread the word</h2>
+    <p>
+      If GratisGIS would help someone you know, such as a small town, a nonprofit, a watershed
+      group or a class, tell them about it. A star on
+      <a href={REPO_URL}>GitHub</a> helps people find the project, and so does a mention in a
+      forum or at a user group.
+    </p>
+
+    <h2>Say hello</h2>
+    <p>
+      Questions, ideas and “I tried this and it worked” stories are all welcome in
+      <a href={DISCUSSIONS_URL}>GitHub Discussions</a>. You do not have to be building anything
+      to post there.
+    </p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary btn-lg" href={DEMO_URL}>Open the demo</a>
+      <a class="btn btn-secondary btn-lg" href={GOOD_FIRST_URL}>Find a first issue</a>
+    </div>
+  </article>
+</Base>
