@@ -149,6 +149,35 @@ const steps = [
       <a href={`${REPO_URL}/issues/1346`}>phone testing issue</a> is a good place to start.
     </p>
 
+    <h2>Still working on</h2>
+    <p>
+      I update both apps constantly, so new builds come often and this list keeps getting
+      shorter. Check that you have the latest build before you report a problem, because it may
+      already be fixed. Here is what is missing today, so you know what to expect.
+    </p>
+    <h3>Android</h3>
+    <ul>
+      <li>
+        External GNSS receivers connect over Bluetooth and USB, but I have not been able to test
+        them with real receivers yet. Correction services such as NTRIP are not built.
+      </li>
+      <li>
+        I have tried it on only a couple of phones and a tablet, so other screen sizes and older
+        Android versions may show problems.
+      </li>
+      <li>Sharing edits between phones without signal is an idea and not started.</li>
+      <li>It is not in Google Play yet.</li>
+    </ul>
+    <h3>iPhone</h3>
+    <ul>
+      <li>No external GNSS receivers or track logging yet.</li>
+      <li>
+        No scanning a barcode or QR code to jump to an asset. Barcode questions in forms do work.
+      </li>
+      <li>Some screens are still catching up to the Android app in look and detail.</li>
+      <li>It is TestFlight only. It is not in the App Store yet.</li>
+    </ul>
+
     <h2>What it is not</h2>
     <p>
       The browser field app is a web app, and the native apps are still in beta. Neither is a
