@@ -11,9 +11,10 @@ import fieldSync from '../assets/shots/field-offline-sync.webp';
 import { DEMO_URL, REPO_URL } from '../lib/site';
 
 const RELEASES_URL = `${REPO_URL}/releases`;
-// Public TestFlight link: none exists yet. Until one does, iOS testers ask
-// for an invite through an issue. Swap this for the TestFlight link later.
-const IOS_INVITE_URL = `${REPO_URL}/issues/new?title=${encodeURIComponent('TestFlight invite request')}&body=${encodeURIComponent('I would like to test the iPhone app. (Please do not put your Apple ID email here. I will ask you for it privately.)')}`;
+// No public TestFlight link exists yet, so iPhone testers email for an invite.
+// Swap this for the public link once there is one.
+const IOS_INVITE_EMAIL = 'matthew.palavido@gmail.com';
+const IOS_INVITE_URL = `mailto:${IOS_INVITE_EMAIL}?subject=${encodeURIComponent('TestFlight invite')}&body=${encodeURIComponent('Please send me a TestFlight invite for the GratisGIS iPhone app. My Apple ID email is: ')}`;
 
 const steps = [
   {
@@ -138,7 +139,8 @@ const steps = [
       </li>
       <li>
         <strong>iPhone:</strong> the beta is on Apple’s TestFlight, which is invite only for
-        now. <a href={IOS_INVITE_URL}>Ask for an invite</a> and I will send one.
+        now. Email me at <a href={IOS_INVITE_URL}>{IOS_INVITE_EMAIL}</a> with the email address of your Apple
+        ID and I will send you an invite.
       </li>
     </ul>
     <p>
