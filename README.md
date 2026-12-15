@@ -15,6 +15,7 @@ pnpm check    # type check
 pnpm build    # static output in dist/
 pnpm sync:releases  # refresh src/data/releases.json from GitHub
 pnpm sync:help      # refresh help/ from the main repository
+pnpm sync:videos    # refresh video thumbnails from YouTube
 ```
 
 ## Release facts
@@ -31,7 +32,7 @@ Portals name these pages as the canonical copy of their help, and the demo keeps
 
 ## Videos
 
-The home page shows the newest three videos from `src/data/videos.json`, newest first. To add an episode, save its 1280x720 thumbnail in `src/assets/videos/`, import it in `src/components/Videos.astro`, and add one entry to the top of the JSON file (`id` is the part after `youtu.be/`). Nothing from YouTube loads until a visitor clicks play, and the player is the privacy-enhanced youtube-nocookie one. Repeat the same steps in the gratisgis.com source.
+The home page shows the newest three videos from `src/data/videos.json`, newest first. To add an episode, add one entry to the top of the JSON file (`id` is the part after `youtu.be/`) and run `pnpm sync:videos`, which saves YouTube's current thumbnail for every listed video into `src/assets/videos/<id>.jpg`. Run it again after swapping a thumbnail on YouTube, then commit the result. Nothing from YouTube loads for a visitor until they click play, and the player is the privacy-enhanced youtube-nocookie one. Repeat the same steps in the gratisgis.com source.
 
 ## Deploy
 
