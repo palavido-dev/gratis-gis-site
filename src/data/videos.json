@@ -1,16 +1,31 @@
 [
   {
+    "id": "6_LtYwOPm_A",
+    "title": "Bring in the data you already have",
+    "summary": "Upload a spreadsheet, shapefile or GeoJSON file, connect a live service, import from ArcGIS Online, or take a full organization archive with you."
+  },
+  {
+    "id": "uuHHfHObung",
+    "title": "Backups and upgrades for a self-hosted portal",
+    "summary": "What a backup contains, taking your data with you, and the one-command upgrade that keeps a safety copy."
+  },
+  {
+    "id": "qYWN5LV0_po",
+    "title": "Maps and dashboards from collected data",
+    "summary": "Style a map by condition and turn the same data into a dashboard with charts."
+  },
+  {
     "id": "MPqxSLzL9HA",
     "title": "Sharing in GratisGIS: who can see what",
     "summary": "Keep a layer private, share it with a group, or make it public, and control what collectors are allowed to do."
   },
   {
-    "id": "h7321JA2lS4",
+    "id": "1T6oRHTbZB4",
     "title": "The field app: forms and maps in one app",
     "summary": "Collect with a form or straight on the map, download an area for offline work, and navigate to a feature on your phone."
   },
   {
-    "id": "fJ0HazpLc6U",
+    "id": "MLhAx_5hKBY",
     "title": "Build a data collection step by step",
     "summary": "A street tree inventory from an empty layer to trees on a map: fields, pick lists, photos, GPS accuracy, and collecting in the field app."
   },
