@@ -10,6 +10,7 @@
 // triads, no invented sample data.
 import { Picture } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import Videos from '../components/Videos.astro';
 import elkins from '../assets/shots/elkins-3d-map.webp';
 import bridges from '../assets/shots/bridges-dashboard.webp';
 import water from '../assets/shots/water-quality-dashboard.webp';
@@ -329,6 +330,8 @@ const jsonLd = [
       </div>
     </div>
   </section>
+
+  <Videos />
 
   <section class="compare" id="compare" aria-labelledby="compare-title">
     <div class="wrap compare-inner">

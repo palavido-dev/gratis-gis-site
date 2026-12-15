@@ -46,3 +46,5 @@ export const PORTAL_PATH_PREFIXES = [
   'signin',
   'whats-new',
 ];
+
+export const YOUTUBE_URL = 'https://www.youtube.com/@gratisgis';
