@@ -3,15 +3,19 @@
 // Latest videos, newest first, from src/data/videos.json. Each card is
 // a plain link to YouTube until it is clicked; then a small script swaps
 // in the privacy-enhanced player. Nothing from YouTube loads before that.
-// To add an episode: save its 1280x720 thumbnail in src/assets/videos/,
-// import it in `thumbs` below, and add one entry to the top of videos.json.
+// To add an episode: run `pnpm sync:videos` after adding one entry to the
+// top of videos.json. It saves YouTube's current thumbnail as <id>.jpg.
+// Run it again whenever a thumbnail is swapped on YouTube.
 import { Picture } from 'astro:assets';
 import videos from '../data/videos.json';
-import ep1 from '../assets/videos/ep1.webp';
-import ep2 from '../assets/videos/ep2.webp';
 import { YOUTUBE_URL } from '../lib/site';
 
-const thumbs: Record<string, ImageMetadata> = { ep1, ep2 };
+// One file per video, named by its id: src/assets/videos/<id>.webp or .jpg.
+const files = import.meta.glob<{ default: ImageMetadata }>('../assets/videos/*.{webp,jpg}', { eager: true });
+const thumbs: Record<string, ImageMetadata> = {};
+for (const [path, mod] of Object.entries(files)) {
+  thumbs[path.split('/').pop()!.replace(/\.(webp|jpg)$/, '')] = mod.default;
+}
 const latest = videos.slice(0, 3);
 ---
 
@@ -33,7 +37,7 @@ const latest = videos.slice(0, 3);
           >
             <span class="video-thumb">
               <Picture
-                src={thumbs[v.thumb]}
+                src={thumbs[v.id]}
                 formats={['webp']}
                 fallbackFormat="webp"
                 widths={[400, 640]}
