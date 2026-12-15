@@ -1,5 +1,10 @@
 [
   {
+    "id": "fJ0HazpLc6U",
+    "title": "Build a data collection step by step",
+    "summary": "A street tree inventory from an empty layer to trees on a map: fields, pick lists, photos, GPS accuracy, and collecting in the field app."
+  },
+  {
     "id": "nAnUef9yqmw",
     "title": "Install GratisGIS on your own server",
     "summary": "A real install on a brand new Linux server. It takes one command and three questions, and it was done in about four minutes."
