@@ -29,6 +29,10 @@ Pushes to `main` and the scheduled build refresh the copy before building, so he
 
 Portals name these pages as the canonical copy of their help, and the demo keeps its own copy out of search.
 
+## Videos
+
+The home page shows the newest three videos from `src/data/videos.json`, newest first. To add an episode, save its 1280x720 thumbnail in `src/assets/videos/`, import it in `src/components/Videos.astro`, and add one entry to the top of the JSON file (`id` is the part after `youtu.be/`). Nothing from YouTube loads until a visitor clicks play, and the player is the privacy-enhanced youtube-nocookie one. Repeat the same steps in the gratisgis.com source.
+
 ## Deploy
 
 `.github/workflows/site.yml` builds every pull request. A push to `main`, a manual run and a scheduled run every 6 hours build and deploy to GitHub Pages once the repository variable `SITE_DEPLOY` is `true`. The first-time setup and the move of the demo to `demo.gratisgis.org` are in [docs/cutover.md](docs/cutover.md).

@@ -1,0 +1,73 @@
+---
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Latest videos, newest first, from src/data/videos.json. Each card is
+// a plain link to YouTube until it is clicked; then a small script swaps
+// in the privacy-enhanced player. Nothing from YouTube loads before that.
+// To add an episode: save its 1280x720 thumbnail in src/assets/videos/,
+// import it in `thumbs` below, and add one entry to the top of videos.json.
+import { Picture } from 'astro:assets';
+import videos from '../data/videos.json';
+import ep1 from '../assets/videos/ep1.webp';
+import ep2 from '../assets/videos/ep2.webp';
+import { YOUTUBE_URL } from '../lib/site';
+
+const thumbs: Record<string, ImageMetadata> = { ep1, ep2 };
+const latest = videos.slice(0, 3);
+---
+
+<section class="wrap section" id="videos" aria-labelledby="videos-title">
+  <h2 id="videos-title">Watch it work</h2>
+  <p class="section-intro">
+    Short videos where I show GratisGIS rather than describe it. New ones go on the{' '}
+    <a href={YOUTUBE_URL}>GratisGIS YouTube channel</a>.
+  </p>
+  <ul class="video-grid">
+    {
+      latest.map((v) => (
+        <li>
+          <a
+            class="video-card"
+            href={`https://youtu.be/${v.id}`}
+            data-video={v.id}
+            data-title={v.title}
+          >
+            <span class="video-thumb">
+              <Picture
+                src={thumbs[v.thumb]}
+                formats={['webp']}
+                fallbackFormat="webp"
+                widths={[400, 640]}
+                sizes="(min-width: 900px) 360px, 100vw"
+                alt=""
+              />
+              <span class="video-play" aria-hidden="true"></span>
+            </span>
+            <strong>{v.title}</strong>
+          </a>
+          <p>{v.summary}</p>
+        </li>
+      ))
+    }
+  </ul>
+  <p class="video-more"><a class="more" href={YOUTUBE_URL}>All videos on YouTube</a></p>
+</section>
+
+<script>
+  // Swap a card's thumbnail for the player when it is clicked. Without
+  // JavaScript the link opens the video on YouTube.
+  document.querySelectorAll<HTMLAnchorElement>('a.video-card[data-video]').forEach((card) => {
+    card.addEventListener('click', (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+      e.preventDefault();
+      const frame = document.createElement('iframe');
+      frame.src = `https://www.youtube-nocookie.com/embed/${card.dataset.video}?autoplay=1&rel=0`;
+      frame.title = card.dataset.title ?? 'GratisGIS video';
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.allowFullscreen = true;
+      const thumb = card.querySelector('.video-thumb');
+      thumb?.replaceChildren(frame);
+      card.querySelector('strong')?.remove();
+      frame.focus();
+    });
+  });
+</script>
