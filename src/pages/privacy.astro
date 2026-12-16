@@ -1,7 +1,7 @@
 ---
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// Privacy statement for this website and for GratisGIS Publisher, the
-// private tool that uploads the project's videos to YouTube. Google's
+// Privacy statement for this website, the GratisGIS Field apps and
+// GratisGIS Publisher, the private tool that uploads the project's videos to YouTube. Google's
 // OAuth consent screen links here, so keep the Publisher section true
 // to what the tool does. It does not cover the demo or anyone's own
 // GratisGIS server.
@@ -9,7 +9,7 @@ import Base from '../layouts/Base.astro';
 import { DEMO_URL } from '../lib/site';
 
 const CONTACT_EMAIL = 'matthew.palavido@gmail.com';
-const UPDATED = 'December 15, 2026';
+const UPDATED = 'December 16, 2026';
 ---
 
 <Base
@@ -22,8 +22,9 @@ const UPDATED = 'December 15, 2026';
     <p class="eyebrow">Privacy</p>
     <h1>Privacy</h1>
     <p>
-      This page covers two things: this website, gratisgis.org, and GratisGIS Publisher, a private
-      tool I use to upload the project's videos to YouTube. It does not cover the
+      This page covers three things: this website, gratisgis.org, the GratisGIS Field apps for iPhone
+      and Android, and GratisGIS Publisher, a private tool I use to upload the project's videos to
+      YouTube. It does not cover the
       <a href={DEMO_URL}>live demo</a> or a GratisGIS server that you or someone else runs. Whoever
       runs a server decides what happens to the data on it.
     </p>
@@ -46,6 +47,40 @@ const UPDATED = 'December 15, 2026';
         the form. If you send the form, a small Cloudflare Worker checks it and emails your
         answers to me. The Worker stores nothing. I keep the email so I can reply, and I do not
         share it.
+      </li>
+    </ul>
+
+    <h2 id="field-apps">GratisGIS Field apps</h2>
+    <p>
+      GratisGIS Field is the data collection app for iPhone and Android. You sign in to a GratisGIS
+      portal that you or your organization runs, and the app works with that portal only.
+    </p>
+    <ul>
+      <li>
+        <strong>What it can use.</strong> Your location (including while a line or track is being
+        recorded with the screen locked, only after you start it), the camera, the microphone,
+        your photos when you choose to add one or save a copy, and Bluetooth for an external GNSS
+        receiver, only when you ask for each. Each one asks for your permission first and works
+        without the others.
+      </li>
+      <li>
+        <strong>Where your data goes.</strong> Records, photos, audio, locations and your sign-in
+        are kept on your phone and sent to your portal, and nowhere else. I do not receive them
+        and I do not see them. Whoever runs your portal decides how long it keeps them and who can
+        read them.
+      </li>
+      <li>
+        <strong>What the app does not do.</strong> It has no analytics, no advertising, no
+        tracking and no crash reporting, and it does not share data with anyone.
+      </li>
+      <li>
+        <strong>Removing your data.</strong> Sign out or use Remove from device to clear what the
+        app saved on your phone. Removing records, or your account, on the portal is done through
+        the portal. Ask the person who runs it.
+      </li>
+      <li>
+        <strong>Accounts.</strong> The app does not create accounts. You sign in with an account
+        from your portal.
       </li>
     </ul>
 
