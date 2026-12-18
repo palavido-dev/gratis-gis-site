@@ -1,0 +1,33 @@
+---
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Store buttons for the native field apps. The App Store button links to the
+// live listing. Google Play is not live yet, so its button is not a link and
+// says so. When it goes live, add PLAY_STORE_URL to lib/site.ts and link it here.
+import { APP_STORE_URL } from '../lib/site';
+---
+<div class="app-badges">
+  <a class="app-badge" href={APP_STORE_URL} aria-label="Download GratisGIS Field on the App Store">
+    <svg class="app-badge-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm4.2 4.2-.9 1.5 5.5 9.1.9-1.5-5.5-9.1Zm-2.7 8.3h10.2v-1.7H6.5v1.7Zm5.3-9.1-.9 1.5 1.1 1.8.9-1.5-1.1-1.8Z"/></svg>
+    <span><small>Download on the</small><strong>App Store</strong></span>
+  </a>
+  <span class="app-badge app-badge-soon" role="note" aria-label="Google Play version coming soon">
+    <svg class="app-badge-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.3v17.4c0 .5.5.8.9.5l14-8.7c.4-.2.4-.8 0-1L5.9 2.8c-.4-.3-.9 0-.9.5Z"/></svg>
+    <span><small>Google Play</small><strong>Coming soon</strong></span>
+  </span>
+</div>
+
+<style>
+  .app-badges { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.25rem 0; }
+  .app-badge {
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    min-width: 10.5rem; padding: 0.55rem 1rem;
+    background: #000; color: #fff; text-decoration: none;
+    border: 1px solid #8a8a8a; border-radius: 0.6rem; line-height: 1.1;
+  }
+  .app-badge-icon { width: 1.9rem; height: 1.9rem; flex: none; }
+  .app-badge small { display: block; font-size: 0.7rem; font-weight: 400; }
+  .app-badge strong { display: block; font-size: 1.15rem; font-weight: 600; }
+  a.app-badge:hover { background: #222; }
+  a.app-badge:focus-visible { outline: 3px solid #4c9aff; outline-offset: 2px; }
+  .app-badge-soon { opacity: 0.6; cursor: default; }
+</style>
