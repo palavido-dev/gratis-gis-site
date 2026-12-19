@@ -10,6 +10,7 @@
 // triads, no invented sample data.
 import { Picture } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import AppBadges from '../components/AppBadges.astro';
 import Videos from '../components/Videos.astro';
 import elkins from '../assets/shots/elkins-3d-map.webp';
 import bridges from '../assets/shots/bridges-dashboard.webp';
@@ -258,9 +259,10 @@ const jsonLd = [
         <p>
           Before they leave, the crew downloads the area they will work in. They collect points,
           photos and form answers all day on a phone, and the edits sync when they are back in
-          range. The field app runs in the phone’s browser, so there is nothing to install from an
-          app store.
+          range. The iPhone app is in the App Store, and the field app also runs in the phone’s
+          browser.
         </p>
+        <AppBadges />
         <a class="more" href="/field-data-collection/">How offline field collection works</a>
       </div>
       <div class="story-media">
