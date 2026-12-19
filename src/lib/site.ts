@@ -6,6 +6,7 @@
 export const SITE_URL = 'https://gratisgis.org';
 export const DEMO_URL = 'https://demo.gratisgis.org';
 export const REPO_URL = 'https://github.com/palavido-dev/gratis-gis';
+export const APP_STORE_URL = 'https://apps.apple.com/app/id6843453653';
 export const QGIS_PLUGIN_URL = 'https://github.com/palavido-dev/gratis-gis-qgis';
 
 export const SITE_TITLE = 'GratisGIS: open source, self-hosted alternative to ArcGIS Online';

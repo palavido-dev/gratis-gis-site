@@ -4,11 +4,8 @@
 // students. Detail lives in CONTRIBUTING.md in the main repository, so
 // this page stays short and links there instead of repeating it.
 import Base from '../layouts/Base.astro';
-import { DEMO_URL, REPO_URL, repoFile } from '../lib/site';
+import { APP_STORE_URL, DEMO_URL, REPO_URL, repoFile } from '../lib/site';
 
-// No public TestFlight link exists yet, so iPhone testers email for an invite.
-const IOS_INVITE_EMAIL = 'matthew.palavido@gmail.com';
-const IOS_INVITE_URL = `mailto:${IOS_INVITE_EMAIL}?subject=${encodeURIComponent('TestFlight invite')}&body=${encodeURIComponent('Please send me a TestFlight invite for the GratisGIS iPhone app. My Apple ID email is: ')}`;
 const RELEASES_URL = `${REPO_URL}/releases`;
 const ISSUES_URL = `${REPO_URL}/issues`;
 const GOOD_FIRST_URL = `${ISSUES_URL}?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22`;
@@ -63,7 +60,7 @@ const DISCUSSIONS_URL = `${REPO_URL}/discussions`;
 
     <h2>Test the phone apps</h2>
     <p>
-      The Android and iPhone field apps are in beta, and I need people who will actually take
+      The Android field app is in beta and the iPhone app is new, and I need people who will actually take
       them outside. Real phones, real signal problems and real data entry teach me things I
       cannot learn at my desk.
     </p>
@@ -74,14 +71,13 @@ const DISCUSSIONS_URL = `${REPO_URL}/discussions`;
         <a href="/help/items/field-app-android/">install steps</a> walk through it.
       </li>
       <li>
-        <strong>iPhone:</strong> the beta is on TestFlight, which is invite only for now. Email
-        me at <a href={IOS_INVITE_URL}>{IOS_INVITE_EMAIL}</a> with the email address of your
-        Apple ID and I will send you an invite.
+        <strong>iPhone:</strong> install GratisGIS Field from the
+        <a href={APP_STORE_URL}>App Store</a>.
       </li>
     </ul>
     <p>
       The <a href={`${ISSUES_URL}/1346`}>phone testing issue</a> is the place to say what felt
-      rough. Both apps are beta software, so expect some rough edges.
+      rough. Expect some rough edges.
     </p>
 
     <h2>Translate it</h2>

@@ -1,0 +1,29 @@
+---
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Store links for the native field apps. The App Store badge is Apple's
+// official artwork, served from Apple's badge service. Google's badge may only
+// be used to drive downloads or pre-registration on a live Play listing, so
+// until the Play listing exists this shows plain text. When it goes live, add
+// PLAY_STORE_URL to lib/site.ts and use Google's official badge here.
+import { APP_STORE_URL } from '../lib/site';
+---
+<div class="app-badges">
+  <a class="app-badge-apple" href={APP_STORE_URL}>
+    <img
+      src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us"
+      alt="Download on the App Store"
+      width="144"
+      height="48"
+      loading="lazy"
+    />
+  </a>
+  <span class="app-badge-soon">Coming soon to Google Play</span>
+</div>
+
+<style>
+  .app-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin: 1.25rem 0; }
+  .app-badge-apple { display: inline-block; line-height: 0; }
+  .app-badge-apple img { height: 48px; width: auto; }
+  .app-badge-apple:focus-visible { outline: 3px solid #4c9aff; outline-offset: 2px; }
+  .app-badge-soon { color: var(--muted, #5b6770); font-size: 0.95rem; }
+</style>
