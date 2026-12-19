@@ -44,7 +44,7 @@
       ]
     },
     "gratis": {
-      "text": "Small GIS teams that want a portal they run themselves, with no per-user fees, standards-based endpoints, an offline browser field app, full edit history and an ArcGIS Online importer. Still young, and not a drop-in for Esri’s app builders.",
+      "text": "Small GIS teams that want a portal they run themselves, with no per-user fees, standards-based endpoints, offline field apps for the browser, iPhone and Android, full edit history and an ArcGIS Online importer. Still young, and not a drop-in for Esri’s app builders.",
       "src": [
         "https://github.com/palavido-dev/gratis-gis/blob/main/README.md"
       ]
@@ -415,7 +415,7 @@
               ]
             },
             "gratis": {
-              "text": "An offline field app that runs in the browser, with forms and sync. No store-listed native app. An Android app is in development and unreleased.",
+              "text": "An offline field app that runs in the browser, with forms and sync, plus a native iPhone and iPad app on the App Store. The Android app is in beta and installs from GitHub.",
               "lead": "Partial",
               "src": [
                 "https://github.com/palavido-dev/gratis-gis/blob/main/docs/mobile-field-app.md",
@@ -768,16 +768,16 @@
       "src": "https://github.com/palavido-dev/gratis-gis/blob/main/README.md"
     },
     {
-      "text": "There is no store-listed native mobile app. The field app runs in the browser, and an Android app is still in development.",
+      "text": "It does not serve WMS or WFS. Clients use OGC API Features and Tiles instead.",
+      "src": "https://github.com/palavido-dev/gratis-gis/blob/main/CHANGELOG.md"
+    },
+    {
+      "text": "The Android app is in beta and is not in Google Play yet. The iPhone app is new, and neither matches Field Maps feature for feature.",
       "src": "https://github.com/palavido-dev/gratis-gis/blob/main/docs/mobile-field-app.md"
     },
     {
       "text": "Enterprise single sign-on stops at OpenID Connect. SAML is future work.",
       "src": "https://github.com/palavido-dev/gratis-gis/blob/main/docs/auth-model.md"
-    },
-    {
-      "text": "It does not serve WMS or WFS. Clients use OGC API Features and Tiles instead.",
-      "src": "https://github.com/palavido-dev/gratis-gis/blob/main/CHANGELOG.md"
     },
     {
       "text": "Nobody hosts it for you yet. You run the server, the backups and the upgrades.",
