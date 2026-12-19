@@ -597,7 +597,7 @@
               ]
             },
             "gratis": {
-              "text": "OGC API Features, Tiles, Styles and Records, plus STAC, CSW and an Esri-style feature service. No WMS or WFS.",
+              "text": "OGC API Features, Tiles, Styles and Records, plus STAC, CSW and an Esri-style feature service. WMTS, WMS and WFS (with editing through WFS-T) for desktop GIS.",
               "lead": "Yes",
               "src": [
                 "https://github.com/palavido-dev/gratis-gis/blob/main/CHANGELOG.md",
@@ -774,10 +774,6 @@
     {
       "text": "Enterprise single sign-on stops at OpenID Connect. SAML is future work.",
       "src": "https://github.com/palavido-dev/gratis-gis/blob/main/docs/auth-model.md"
-    },
-    {
-      "text": "It does not serve WMS or WFS. Clients use OGC API Features and Tiles instead.",
-      "src": "https://github.com/palavido-dev/gratis-gis/blob/main/CHANGELOG.md"
     },
     {
       "text": "Nobody hosts it for you yet. You run the server, the backups and the upgrades.",
