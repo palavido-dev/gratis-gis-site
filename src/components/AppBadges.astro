@@ -3,7 +3,7 @@
 // Store links for the native field apps. The App Store badge is Apple's
 // official artwork, served from Apple's badge service. Google's badge may only
 // be used to drive downloads or pre-registration on a live Play listing, so
-// until the Play listing exists this shows plain text. When it goes live, add
+// until the Play listing exists this shows a greyed button of our own (no Google artwork). When it goes live, add
 // PLAY_STORE_URL to lib/site.ts and use Google's official badge here.
 import { APP_STORE_URL } from '../lib/site';
 ---
@@ -17,7 +17,10 @@ import { APP_STORE_URL } from '../lib/site';
       loading="lazy"
     />
   </a>
-  <span class="app-badge-soon">Coming soon to Google Play</span>
+  <span class="app-badge-soon" role="note" aria-label="Google Play version coming soon">
+    <small>Google Play</small>
+    <strong>Coming soon</strong>
+  </span>
 </div>
 
 <style>
@@ -25,5 +28,12 @@ import { APP_STORE_URL } from '../lib/site';
   .app-badge-apple { display: inline-block; line-height: 0; }
   .app-badge-apple img { height: 48px; width: auto; }
   .app-badge-apple:focus-visible { outline: 3px solid #4c9aff; outline-offset: 2px; }
-  .app-badge-soon { color: var(--muted, #5b6770); font-size: 0.95rem; }
+  .app-badge-soon {
+    display: inline-flex; flex-direction: column; justify-content: center;
+    box-sizing: border-box; height: 48px; min-width: 144px; padding: 0 1rem;
+    background: #6b7280; color: #fff; border: 1px solid #9ca3af; border-radius: 9px;
+    line-height: 1.15; cursor: default;
+  }
+  .app-badge-soon small { font-size: 0.7rem; }
+  .app-badge-soon strong { font-size: 1.05rem; font-weight: 600; }
 </style>
