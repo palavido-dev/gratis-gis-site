@@ -597,7 +597,7 @@
               ]
             },
             "gratis": {
-              "text": "OGC API Features, Tiles, Styles and Records, plus STAC, CSW and an Esri-style feature service. WMTS, WMS and WFS (with editing through WFS-T) for desktop GIS.",
+              "text": "OGC API Features, Tiles, Styles and Records, plus STAC, CSW and an Esri-style feature service. No WMS or WFS.",
               "lead": "Yes",
               "src": [
                 "https://github.com/palavido-dev/gratis-gis/blob/main/CHANGELOG.md",
@@ -766,6 +766,10 @@
     {
       "text": "It is not a drop-in for Experience Builder, Survey123 or Field Maps. Moving over means rebuilding apps and surveys.",
       "src": "https://github.com/palavido-dev/gratis-gis/blob/main/README.md"
+    },
+    {
+      "text": "It does not serve WMS or WFS. Clients use OGC API Features and Tiles instead.",
+      "src": "https://github.com/palavido-dev/gratis-gis/blob/main/CHANGELOG.md"
     },
     {
       "text": "The Android app is in beta and is not in Google Play yet. The iPhone app is new, and neither matches Field Maps feature for feature.",
