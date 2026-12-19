@@ -597,7 +597,7 @@
               ]
             },
             "gratis": {
-              "text": "OGC API Features, Tiles, Styles and Records, plus STAC, CSW and an Esri-style feature service. No WMS or WFS.",
+              "text": "OGC API Features, Tiles, Styles and Records, plus STAC, CSW and an Esri-style feature service. WMTS, WMS and WFS (with editing through WFS-T) for desktop GIS.",
               "lead": "Yes",
               "src": [
                 "https://github.com/palavido-dev/gratis-gis/blob/main/CHANGELOG.md",
