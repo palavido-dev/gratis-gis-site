@@ -1,30 +1,30 @@
 {
-  "currentVersion": "2.0.0",
-  "currentDate": "Dec 1, 2026",
-  "currentIsoDate": "2026-12-01",
+  "currentVersion": "2.5.0",
+  "currentDate": "Dec 19, 2026",
+  "currentIsoDate": "2026-12-19",
   "recent": [
     {
-      "version": "2.0.0",
-      "date": "Dec 1, 2026",
-      "isoDate": "2026-12-01",
-      "summary": "GratisGIS 2.0 is the biggest release since 1.0."
+      "version": "2.5.0",
+      "date": "Dec 19, 2026",
+      "isoDate": "2026-12-19",
+      "summary": "Minor release. Your layers in QGIS and ArcGIS Pro as OGC services, Tap mode, confirm-location, undo and send options in the field apps, links and QR codes…"
     },
     {
-      "version": "1.7.0",
-      "date": "Nov 23, 2026",
-      "isoDate": "2026-11-23",
-      "summary": "Minor release: a full expression language with data access, Field Maps and users-and-groups import from ArcGIS Online, external GNSS receivers in the field…"
+      "version": "2.4.0",
+      "date": "Dec 13, 2026",
+      "isoDate": "2026-12-13",
+      "summary": "Minor release. Offline imagery basemaps, a Collect list that starts a record from the exact symbol, travel time and grouping additions to What's Here, clearer…"
     },
     {
-      "version": "1.6.1",
-      "date": "Nov 13, 2026",
-      "isoDate": "2026-11-13",
-      "summary": "Patch release: the sign-in page logo, a deploy step that keeps Keycloak's login theme current, release tagging, and a dependency security update."
+      "version": "2.3.0",
+      "date": "Dec 13, 2026",
+      "isoDate": "2026-12-13",
+      "summary": "Minor release. Map books (printable PDF map books, on by default), faster dashboards on large layers, a fix for a crash on very large layers after an upgrade…"
     }
   ],
-  "releaseCount": 121,
+  "releaseCount": 130,
   "firstReleaseMonth": "July 2026",
   "v1Date": "October 31, 2026",
   "v1IsoDate": "2026-10-31",
-  "generatedAt": "2026-12-01T22:39:30.482Z"
+  "generatedAt": "2026-12-22T11:04:21.440Z"
 }

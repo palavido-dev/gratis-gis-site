@@ -115,6 +115,31 @@ const steps = [
       XLSForm, so existing surveys do not have to be retyped.
     </p>
 
+    <h2>Hands-free voice and network tracing</h2>
+    <p>
+      The native apps have two features meant for work where your hands are busy or the
+      problem is underground.
+    </p>
+    <ul>
+      <li>
+        <strong>Voice capture:</strong> say the answers to a form and watch them fill in, or
+        start a hands-free session where saying “point” drops a point at your GPS position and
+        opens its form. The phone speaks back what it understood, so a wrong guess is easy to
+        hear and fix. It works in English. On an iPhone the speech is always recognized on the
+        phone. On Android it is recognized on the phone when the phone supports that, and
+        otherwise the phone’s normal speech service is used, which may send the audio off the
+        phone. Voice is in the Android app now. The iPhone version is in testing and is not in
+        the App Store yet.
+      </li>
+      <li>
+        <strong>Utility network tracing:</strong> link a network of pipes and valves to a
+        collection, tap a pipe, and the app shows which valves to close and how far the
+        shut-off reaches, with no signal needed once the network is saved on the phone. It is
+        in the Android app, and it needs the next portal release, which adds network support. It
+        does not work with v2.5.0 or older.
+      </li>
+    </ul>
+
     <h2>Your data stays yours</h2>
     <p>
       Collected features go straight into PostgreSQL with PostGIS on your own server. They are
@@ -168,8 +193,11 @@ const steps = [
     </ul>
     <h3>iPhone</h3>
     <ul>
-      <li>No external GNSS receivers or track logging yet.</li>
-      <li>Some screens are still catching up to the Android app in look and detail.</li>
+      <li>
+        The version in the App Store is the first release. Voice capture, network tracing,
+        Bluetooth receivers and track logging are being tested on TestFlight and will arrive in
+        the next App Store update.
+      </li>
     </ul>
 
     <h2>What it is not</h2>
