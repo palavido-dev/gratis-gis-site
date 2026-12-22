@@ -768,10 +768,6 @@
       "src": "https://github.com/palavido-dev/gratis-gis/blob/main/README.md"
     },
     {
-      "text": "It does not serve WMS or WFS. Clients use OGC API Features and Tiles instead.",
-      "src": "https://github.com/palavido-dev/gratis-gis/blob/main/CHANGELOG.md"
-    },
-    {
       "text": "The Android app is in beta and is not in Google Play yet. The iPhone app is new, and neither matches Field Maps feature for feature.",
       "src": "https://github.com/palavido-dev/gratis-gis/blob/main/docs/mobile-field-app.md"
     },
