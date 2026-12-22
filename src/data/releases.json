@@ -1,8 +1,14 @@
 {
-  "currentVersion": "2.5.0",
-  "currentDate": "Dec 19, 2026",
-  "currentIsoDate": "2026-12-19",
+  "currentVersion": "2.6.0",
+  "currentDate": "Dec 22, 2026",
+  "currentIsoDate": "2026-12-22",
   "recent": [
+    {
+      "version": "2.6.0",
+      "date": "Dec 22, 2026",
+      "isoDate": "2026-12-22",
+      "summary": "Minor release. Utility network tracing (shut-off valves, flow, customers) in the portal and in the Android and iOS apps, hands-free voice capture in the apps…"
+    },
     {
       "version": "2.5.0",
       "date": "Dec 19, 2026",
@@ -14,17 +20,11 @@
       "date": "Dec 13, 2026",
       "isoDate": "2026-12-13",
       "summary": "Minor release. Offline imagery basemaps, a Collect list that starts a record from the exact symbol, travel time and grouping additions to What's Here, clearer…"
-    },
-    {
-      "version": "2.3.0",
-      "date": "Dec 13, 2026",
-      "isoDate": "2026-12-13",
-      "summary": "Minor release. Map books (printable PDF map books, on by default), faster dashboards on large layers, a fix for a crash on very large layers after an upgrade…"
     }
   ],
-  "releaseCount": 130,
+  "releaseCount": 131,
   "firstReleaseMonth": "July 2026",
   "v1Date": "October 31, 2026",
   "v1IsoDate": "2026-10-31",
-  "generatedAt": "2026-12-22T11:04:21.440Z"
+  "generatedAt": "2026-12-22T22:45:17.953Z"
 }
