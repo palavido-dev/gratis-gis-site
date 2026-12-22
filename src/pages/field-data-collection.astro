@@ -125,16 +125,18 @@ const steps = [
         <strong>Voice capture:</strong> say the answers to a form and watch them fill in, or
         start a hands-free session where saying “point” drops a point at your GPS position and
         opens its form. The phone speaks back what it understood, so a wrong guess is easy to
-        hear and fix. It works in English, and the speech is recognized on the phone. Voice is
-        in the Android app now. The iPhone version is in testing and is not in the App Store
-        yet. I have not tested hands-free voice with the iPhone locked on a real phone, so
-        treat that part as unproven.
+        hear and fix. It works in English. On an iPhone the speech is always recognized on the
+        phone. On Android it is recognized on the phone when the phone supports that, and
+        otherwise the phone’s normal speech service is used, which may send the audio off the
+        phone. Voice is in the Android app now. The iPhone version is in testing and is not in
+        the App Store yet.
       </li>
       <li>
         <strong>Utility network tracing:</strong> link a network of pipes and valves to a
         collection, tap a pipe, and the app shows which valves to close and how far the
         shut-off reaches, with no signal needed once the network is saved on the phone. It is
-        in the Android app and will reach the portal in its next release.
+        in the Android app, and it needs the next portal release, which adds network support. It
+        does not work with v2.5.0 or older.
       </li>
     </ul>
 
