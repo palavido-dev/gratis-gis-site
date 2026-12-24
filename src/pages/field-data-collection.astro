@@ -128,14 +128,13 @@ const steps = [
         hear and fix. It works in English. On an iPhone the speech is always recognized on the
         phone. On Android it is recognized on the phone when the phone supports that, and
         otherwise the phone’s normal speech service is used, which may send the audio off the
-        phone. Voice is in the Android app now. The iPhone version is in testing and is not in
-        the App Store yet.
+        phone. Voice is in both the iPhone and the Android app.
       </li>
       <li>
         <strong>Utility network tracing:</strong> link a network of pipes and valves to a
         collection, tap a pipe, and the app shows which valves to close and how far the
         shut-off reaches, with no signal needed once the network is saved on the phone. It is
-        in the Android app, and it needs portal v2.6.0 or newer, which adds network support. It
+        in both the iPhone and the Android app, and it needs portal v2.6.0 or newer, which adds network support. It
         does not work with v2.5.0 or older.
       </li>
     </ul>
@@ -194,9 +193,12 @@ const steps = [
     <h3>iPhone</h3>
     <ul>
       <li>
-        The version in the App Store is the first release. Voice capture, network tracing,
-        Bluetooth receivers and track logging are being tested on TestFlight and will arrive in
-        the next App Store update.
+        External GNSS receivers connect over Bluetooth LE. I have not been able to test them
+        with real receivers yet, so try yours before you depend on it. Correction services such
+        as NTRIP are not built.
+      </li>
+      <li>
+        Voice capture works in English only for now.
       </li>
     </ul>
 
@@ -204,7 +206,7 @@ const steps = [
     <p>
       The browser field app is a web app, and the native apps are young. Neither is a
       drop-in replacement for ArcGIS Field Maps or Survey123 yet. The browser app does not support
-      external GNSS receivers, and receiver support in the Android app is untested. If you depend
+      external GNSS receivers, and receiver support in the native apps is untested. If you depend
       on a receiver or on Survey123’s advanced form logic, test your workflow on the demo first.{' '}
       <a href="/help/coming-from-arcgis/field-maps-to-data-collection/">Field Maps to data collection</a>{' '}
       maps a Field Maps setup onto GratisGIS step by step. The{' '}
