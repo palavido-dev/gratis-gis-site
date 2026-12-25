@@ -1,5 +1,15 @@
 [
   {
+    "id": "_umMuXLsLhU",
+    "title": "Find the valves to shut off: utility network tracing",
+    "summary": "Click a pipe to see which valves isolate it, what to do when one will not turn, and the warnings for calls that need a second look."
+  },
+  {
+    "id": "bAKeZrKg6yA",
+    "title": "Utility network tracing: set up a network and check its connections",
+    "summary": "Choose the pipes and valves layers, save with no validate step, then use the connection checker to find and fix gaps."
+  },
+  {
     "id": "6_LtYwOPm_A",
     "title": "Bring in the data you already have",
     "summary": "Upload a spreadsheet, shapefile or GeoJSON file, connect a live service, import from ArcGIS Online, or take a full organization archive with you."
