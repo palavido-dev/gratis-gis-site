@@ -3,7 +3,12 @@
 // Static output only. GitHub Pages serves dist/ as is.
 import { defineConfig } from 'astro/config';
 import { execSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
 import sitemap from '@astrojs/sitemap';
+
+// The ArcGIS Pro page stays out of the sitemap until its first release.
+const proAddin = JSON.parse(readFileSync(new URL('./src/data/proaddin.json', import.meta.url), 'utf8'));
+const proAddinLive = proAddin.released && !!proAddin.downloadUrl;
 
 function lastCommitDate() {
   try {
@@ -28,7 +33,7 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/404'),
+      filter: (page) => !page.includes('/404') && (proAddinLive || !page.includes('/arcgis-pro')),
       // Date of the last commit to this site, so crawlers see a real
       // "last changed" and not the time of the scheduled rebuild.
       ...(lastCommit ? { lastmod: lastCommit } : {}),
