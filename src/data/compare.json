@@ -764,7 +764,7 @@
   ],
   "behind": [
     {
-      "text": "It is not a drop-in for Experience Builder, Survey123 or Field Maps. Moving over means rebuilding apps and surveys.",
+      "text": "Nothing moves over as is. Web maps, layers and Field Maps setups import, an XLSForm survey keeps its questions but not its logic, and apps are rebuilt. The app builder is smaller than Experience Builder.",
       "src": "https://github.com/palavido-dev/gratis-gis/blob/main/README.md"
     },
     {
