@@ -550,10 +550,10 @@
               ]
             },
             "gratis": {
-              "text": "OpenID Connect and social login through Keycloak. SAML is listed as future work.",
+              "text": "OpenID Connect through Keycloak: Microsoft Entra (tested against a real Entra directory), Google and other providers. Roles come from provider groups, Entra groups can be picked by name, and people disabled at Microsoft are cut off at the next provider check when that check is on. No SAML.",
               "lead": "Partial",
               "src": [
-                "https://github.com/palavido-dev/gratis-gis/blob/main/docs/auth-model.md"
+                "https://github.com/palavido-dev/gratis-gis/blob/main/docs/sign-in-providers.md"
               ]
             },
             "geonode": {
@@ -772,7 +772,7 @@
       "src": "https://github.com/palavido-dev/gratis-gis/blob/main/docs/mobile-field-app.md"
     },
     {
-      "text": "Enterprise single sign-on stops at OpenID Connect. SAML is future work.",
+      "text": "Enterprise single sign-on is OpenID Connect only. There is no SAML, and accounts are not provisioned ahead of a person’s first sign-in.",
       "src": "https://github.com/palavido-dev/gratis-gis/blob/main/docs/auth-model.md"
     },
     {
