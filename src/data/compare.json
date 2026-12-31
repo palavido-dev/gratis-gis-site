@@ -44,7 +44,7 @@
       ]
     },
     "gratis": {
-      "text": "Small GIS teams that want a portal they run themselves, with no per-user fees, standards-based endpoints, offline field apps for the browser, iPhone and Android, full edit history and an ArcGIS Online importer. Still young, and not a drop-in for Esri’s app builders.",
+      "text": "Small GIS teams that want a portal they run themselves, with no per-user fees, standards-based endpoints, offline field apps for iPhone and Android, with a browser fallback, full edit history and an ArcGIS Online importer. Still young, and not a drop-in for Esri’s app builders.",
       "src": [
         "https://github.com/palavido-dev/gratis-gis/blob/main/README.md"
       ]
@@ -415,7 +415,7 @@
               ]
             },
             "gratis": {
-              "text": "An offline field app that runs in the browser, with forms and sync, plus a native iPhone and iPad app on the App Store. The Android app is in beta and installs from GitHub.",
+              "text": "Native offline field apps with forms and sync: an iPhone and iPad app on the App Store, and an Android app that is in beta and installs from GitHub. A browser version works as a fallback.",
               "lead": "Partial",
               "src": [
                 "https://github.com/palavido-dev/gratis-gis/blob/main/docs/mobile-field-app.md",
