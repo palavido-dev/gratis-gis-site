@@ -2,12 +2,15 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 // Landing page for offline field data collection. Facts are checked
 // against the in-portal help page "Data collection" and the public
-// demo. The screenshots are the installed field app on an iPhone.
+// demo. The screenshots are the native Android and iPhone apps.
 import { Picture } from 'astro:assets';
 import Base from '../layouts/Base.astro';
-import fieldDownload from '../assets/shots/field-offline-download.webp';
-import fieldCollect from '../assets/shots/field-offline-collect.webp';
-import fieldSync from '../assets/shots/field-offline-sync.webp';
+import androidMap from '../assets/shots/native-android-map.webp';
+import androidForm from '../assets/shots/native-android-form.webp';
+import androidOutbox from '../assets/shots/native-android-outbox.webp';
+import iphoneMap from '../assets/shots/native-iphone-map.webp';
+import iphoneForm from '../assets/shots/native-iphone-form.webp';
+import iphoneOutbox from '../assets/shots/native-iphone-outbox.webp';
 import AppBadges from '../components/AppBadges.astro';
 import { DEMO_URL, REPO_URL } from '../lib/site';
 
@@ -15,22 +18,42 @@ const RELEASES_URL = `${REPO_URL}/releases`;
 
 const steps = [
   {
-    when: 'Before leaving',
-    what: 'Download an area',
-    src: fieldDownload,
-    alt: 'The field app on a phone saying the deployment is ready for offline, with 3 layers, 54 features, 1 form and 2 pick lists cached.',
+    when: 'On the map',
+    what: 'See your layers and your position',
+    src: androidMap,
+    alt: 'The Android app showing a park map with a badge saying Offline copy and a GPS accuracy readout, with the layers, list and locate buttons down the right edge.',
   },
   {
     when: 'In the field',
-    what: 'Collect without signal',
-    src: fieldCollect,
-    alt: 'A road and trail issue report form filled in on a phone in airplane mode, with a large Submit button at the bottom.',
+    what: 'Fill in the form',
+    src: androidForm,
+    alt: 'The Android app showing a condition survey form with pick lists, radio buttons and a Submit button.',
   },
   {
     when: 'Back in range',
-    what: 'Edits sync on their own',
-    src: fieldSync,
-    alt: 'The field map back online, with a Sync 1 button in the header for the edit made offline.',
+    what: 'Send the edits',
+    src: androidOutbox,
+    alt: 'The Android app Outbox listing edits waiting on the phone, with a Sync now button at the bottom.',
+  },
+];
+const iphoneSteps = [
+  {
+    when: 'On the map',
+    what: 'See your layers and your position',
+    src: iphoneMap,
+    alt: 'The iPhone app showing a park map with a Live badge, with the layers, list and locate buttons down the right edge.',
+  },
+  {
+    when: 'In the field',
+    what: 'Fill in the form',
+    src: iphoneForm,
+    alt: 'The iPhone app showing a condition survey form with pick lists, radio buttons and a Submit button.',
+  },
+  {
+    when: 'Back in range',
+    what: 'Send the edits',
+    src: iphoneOutbox,
+    alt: 'The iPhone app Outbox listing edits waiting on the phone, with a Sync now button at the bottom.',
   },
 ];
 ---
@@ -54,9 +77,31 @@ const steps = [
 
     <AppBadges />
 
+    <p class="shots-label"><strong>Android</strong></p>
     <ol class="steps steps-shots">
       {
         steps.map((step) => (
+          <li>
+            <Picture
+              src={step.src}
+              formats={['avif', 'webp']}
+              fallbackFormat="webp"
+              widths={[240, 360, 480]}
+              sizes="(min-width: 900px) 240px, 31vw"
+              alt={step.alt}
+              class="phone"
+            />
+            <span class="when">{step.when}</span>
+            <strong>{step.what}</strong>
+          </li>
+        ))
+      }
+    </ol>
+
+    <p class="shots-label"><strong>iPhone</strong></p>
+    <ol class="steps steps-shots">
+      {
+        iphoneSteps.map((step) => (
           <li>
             <Picture
               src={step.src}
