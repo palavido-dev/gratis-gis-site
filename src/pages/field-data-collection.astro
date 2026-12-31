@@ -46,9 +46,10 @@ const steps = [
     <h1>Offline field data collection without per-user licenses</h1>
     <p>
       GratisGIS includes a field app for collecting GIS data on a phone or tablet, with or without
-      signal. The field app that runs in the phone’s browser works today and can be added to the
-      home screen. The iPhone app is now in the App Store, and the Android app is in beta. Every collector signs in with their own account, and adding collectors
-      costs nothing.
+      signal. The native iPhone app is in the App Store, and the native Android app is in beta.
+      Phones that cannot run either one can use the same field app in the browser, which can be
+      added to the home screen. Every collector signs in with their own account, and adding
+      collectors costs nothing.
     </p>
 
     <AppBadges />
@@ -81,7 +82,7 @@ const steps = [
       </li>
       <li>
         <strong>Hand it to the crew.</strong> Send a link or show the QR code. They open it on
-        their own phone and sign in.
+        their own phone and sign in, in the native app or, as a fallback, in the browser.
       </li>
       <li>
         <strong>Download before leaving.</strong> One tap saves the layers, forms, pick lists and
@@ -147,9 +148,11 @@ const steps = [
 
     <h2>Native iPhone and Android apps</h2>
     <p>
-      The GratisGIS Field app for iPhone and iPad is in the App Store. The Android app is in
-      beta and is not in Google Play yet. I am working toward it, but for now you install it
-      directly.
+      Use the native apps when you can. They use the phone’s camera, GPS and storage directly, and
+      they have features the browser version does not. The GratisGIS Field app for iPhone and
+      iPad is in the App Store. The Android app is in beta and is not in Google Play yet. I am
+      working toward it, but for now you install it directly. If a device cannot run either
+      app, the browser field app does the same everyday work.
     </p>
     <AppBadges />
     <ul>
@@ -204,7 +207,7 @@ const steps = [
 
     <h2>What it is not</h2>
     <p>
-      The browser field app is a web app, and the native apps are young. Not here yet: task
+      The native apps are young, and the browser field app is a fallback with fewer features. Not here yet: task
       assignment, a live view of where crews are, and indoor floor plans. An imported Survey123
       survey keeps its questions but not its logic. The iPhone and Android apps can take their
       position from an external GNSS receiver, and the browser app cannot, but I have not been
