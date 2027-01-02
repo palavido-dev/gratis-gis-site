@@ -85,16 +85,32 @@ const released = addin.released && !!addin.downloadUrl;
         cannot use a browser.
       </li>
       <li>
-        <strong>Browse the portal.</strong> The GratisGIS Catalog pane searches the portal’s data
-        layers and maps. Add a layer to your map with one click.
+        <strong>Browse the portal.</strong> The GratisGIS Catalog pane searches what you can see.
+        Narrow it to your own items, items shared with you, or one of your groups, and to layers or
+        maps. Every item has a “...” menu with what you can do with it. Add a layer to your map with
+        one click.
       </li>
       <li>
-        <strong>Publish a layer.</strong> Send a layer from your map to the portal as a data layer.
-        The add-in warns you when the same source was already published.
+        <strong>Open a portal map in Pro.</strong> It opens as a new map with its layers in order,
+        filters, zoom limits and colors, hidden layers, transparency and groups. Labels and pop-ups
+        stay in the portal.
       </li>
       <li>
-        <strong>Publish a map.</strong> Turn the active map into a portal map. Symbols, labels,
-        pop-ups and scale ranges come along, and the add-in lists anything that could not.
+        <strong>Publish a layer or a map.</strong> Send a layer from your map to the portal, or turn
+        the whole map into a portal map. A report lists anything that did not carry across. The
+        add-in warns you when the same source was already published.
+      </li>
+      <li>
+        <strong>Share.</strong> Choose who can see an item and add or remove groups, without leaving
+        Pro.
+      </li>
+      <li>
+        <strong>Update a map already on the portal.</strong> Add new layers from your Pro map to a
+        portal map, and keep its styling. It warns you when a data collection follows that map.
+      </li>
+      <li>
+        <strong>See what uses an item.</strong> “What uses this” lists the maps and data collections
+        that depend on a layer or map, before you change it.
       </li>
       <li>
         <strong>Restore to a time.</strong> Opens the portal’s restore page for a layer you own, if
@@ -102,8 +118,9 @@ const released = addin.released && !!addin.downloadUrl;
       </li>
     </ul>
     <p>
-      Moving whole layers out of an enterprise geodatabase is still being built and is not in this
-      version.
+      Moving whole layers out of an enterprise geodatabase is still being built. This version only
+      has a read-only check that looks at a layer and reports what would not move cleanly. It
+      changes nothing.
     </p>
 
     <h2>Your IT department</h2>
