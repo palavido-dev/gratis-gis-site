@@ -1,0 +1,151 @@
+---
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Front door for the ArcGIS Pro add-in. Esri has no add-in store for
+// this, so the page itself is where people get the file. Everything that
+// changes per release lives in src/data/proaddin.json: until `released`
+// is true the page shows "coming" instead of a Download button and is
+// kept out of search results. List only what the current build does.
+import Base from '../layouts/Base.astro';
+import addin from '../data/proaddin.json';
+import { DEMO_URL } from '../lib/site';
+
+const released = addin.released && !!addin.downloadUrl;
+---
+
+<Base
+  title="ArcGIS Pro add-in: browse, add and publish with GratisGIS"
+  description="A free add-in for ArcGIS Pro. Search a GratisGIS portal, add its layers to your map, and publish layers and maps back to it."
+  path="/arcgis-pro/"
+  noindex={!released}
+  breadcrumbs={[{ name: 'ArcGIS Pro add-in', path: '/arcgis-pro/' }]}
+>
+  <article class="wrap prose">
+    <p class="eyebrow">ArcGIS Pro</p>
+    <h1>GratisGIS for ArcGIS Pro</h1>
+    <p>
+      Stay in ArcGIS Pro and use your GratisGIS portal from the Catalog pane and the ribbon. The
+      add-in is free and open source.
+    </p>
+
+    <div class="cta-row">
+      {
+        released ? (
+          <a class="btn btn-primary btn-lg" href={addin.downloadUrl} download>
+            Download for ArcGIS Pro
+          </a>
+        ) : (
+          <span class="btn btn-secondary btn-lg" aria-disabled="true">
+            Download coming soon
+          </span>
+        )
+      }
+    </div>
+    <p class="note">
+      {
+        released
+          ? `Version ${addin.version}, ${addin.date}. One small file, signed so Pro can show who published it.`
+          : 'The first signed release is not out yet. This page will carry the download when it is.'
+      }
+    </p>
+
+    <h2>Install it in three steps</h2>
+    <ol>
+      <li>Close ArcGIS Pro, then double-click the file you downloaded.</li>
+      <li>When the Esri Add-In Installation Utility opens, choose <strong>Install Add-In</strong>.</li>
+      <li>
+        Open ArcGIS Pro. You will find a <strong>GratisGIS</strong> tab on the ribbon. Choose Sign
+        in, enter your portal’s address and sign in.
+      </li>
+    </ol>
+    <p>
+      Tested on ArcGIS Pro {addin.testedPro}. To remove it later, use Project, then Add-In
+      Manager in Pro.
+    </p>
+
+    {
+      addin.videoId ? (
+        <>
+          <h2>Watch it work</h2>
+          <p>
+            <a href={`https://youtu.be/${addin.videoId}`}>Install and everyday use, on YouTube</a>
+          </p>
+        </>
+      ) : (
+        <>
+          <h2>Watch it work</h2>
+          <p class="note">A short video on installing and using the add-in is coming with the release.</p>
+        </>
+      )
+    }
+
+    <h2>What it does</h2>
+    <ul>
+      <li>
+        <strong>Sign in.</strong> With your browser, or with a personal API key if your account
+        cannot use a browser.
+      </li>
+      <li>
+        <strong>Browse the portal.</strong> The GratisGIS Catalog pane searches what you can see.
+        Narrow it to your own items, items shared with you, or one of your groups, and to layers or
+        maps. Every item has a “...” menu with what you can do with it. Add a layer to your map with
+        one click.
+      </li>
+      <li>
+        <strong>Open a portal map in Pro.</strong> It opens as a new map with its layers in order,
+        filters, zoom limits and colors, hidden layers, transparency and groups. Labels and pop-ups
+        stay in the portal.
+      </li>
+      <li>
+        <strong>Publish a layer or a map.</strong> Send a layer from your map to the portal, or turn
+        the whole map into a portal map. A report lists anything that did not carry across. The
+        add-in warns you when the same source was already published.
+      </li>
+      <li>
+        <strong>Share.</strong> Choose who can see an item and add or remove groups, without leaving
+        Pro.
+      </li>
+      <li>
+        <strong>Update a map already on the portal.</strong> Add new layers from your Pro map to a
+        portal map, and keep its styling. It warns you when a data collection follows that map.
+      </li>
+      <li>
+        <strong>See what uses an item.</strong> “What uses this” lists the maps and data collections
+        that depend on a layer or map, before you change it.
+      </li>
+      <li>
+        <strong>Restore to a time.</strong> Opens the portal’s restore page for a layer you own, if
+        your portal has that turned on.
+      </li>
+    </ul>
+    <p>
+      Moving whole layers out of an enterprise geodatabase is still being built. This version only
+      has a read-only check that looks at a layer and reports what would not move cleanly. It
+      changes nothing.
+    </p>
+
+    <h2>Your IT department</h2>
+    <p>
+      The add-in is digitally signed. If your organization only allows signed add-ins, ask your
+      administrator to trust the publisher “{addin.publisher}” in Pro’s Add-In Manager. The source code is
+      on <a href="https://github.com/palavido-dev/gratis-gis/tree/main/clients/arcgis-pro">GitHub</a>
+      for anyone who wants to read it.
+    </p>
+
+    <h2>You need a portal first</h2>
+    <p>
+      The add-in connects to a GratisGIS portal. Look around the public demo, or install your own on
+      one Linux server.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary btn-lg" href={DEMO_URL}>Open the demo</a>
+      <a class="btn btn-secondary btn-lg" href="/install/">Install a portal</a>
+    </div>
+  </article>
+</Base>
+
+<style>
+  .note {
+    color: var(--muted-2);
+    font-size: 0.95rem;
+  }
+</style>
